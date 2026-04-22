@@ -1,348 +1,825 @@
 Category:Tech
 Difficulty:Easy
-Question:What does RAM stand for?
-A:Random Access Memory
-B:Read Access Memory
-C:Rapid Analysis Module
-D:Run Active Memory
+Question:What does CPU stand for?
+A:Central Processing Unit
+B:Computer Personal Unit
+C:Central Program Utility
+D:Control Processing Unit
 Correct:A
 
 Category:Tech
 Difficulty:Easy
-Question:Which company developed the iPhone?
-A:Samsung
-B:Microsoft
-C:Apple
-D:Google
-Correct:C
+Question:What is the main function of RAM?
+A:Store files permanently
+B:Execute temporary data for programs
+C:Control hardware devices
+D:Display graphics
+Correct:B
 
 Category:Tech
 Difficulty:Easy
-Question:Which of these is an operating system?
-A:Intel
-B:Linux
-C:Nvidia
-D:Google Chrome
-Correct:B
+Question:What does HTML stand for?
+A:Hyper Text Markup Language
+B:High Tech Machine Learning
+C:Hyperlinks Text Management Language
+D:Home Tool Markup Language
+Correct:A
+
+Category:Tech
+Difficulty:Easy
+Question:What is the full form of URL?
+A:Uniform Resource Locator
+B:Universal Reference Link
+C:Uniform Register Link
+D:User Resource Locator
+Correct:A
 
 Category:Tech
 Difficulty:Easy
 Question:Which device is used to input text into a computer?
 A:Monitor
-B:Mouse
+B:Printer
 C:Keyboard
-D:Printer
+D:Speaker
 Correct:C
 
 Category:Tech
 Difficulty:Easy
-Question:What is the smallest unit of digital information?
-A:Byte
-B:Bit
-C:Nibble
-D:Pixel
+Question:What is an operating system?
+A:A type of hardware
+B:A program that manages computer resources
+C:A storage device
+D:A type of virus
 Correct:B
 
 Category:Tech
 Difficulty:Easy
-Question:Which of these is a storage device?
-A:RAM
-B:Hard Disk Drive
-C:CPU
-D:GPU
+Question:Which of the following is a programming language?
+A:Windows
+B:Python
+C:Google
+D:Keyboard
 Correct:B
+
+Category:Tech
+Difficulty:Easy
+Question:What does “www” stand for?
+A:World Wide Web
+B:Wide World Web
+C:Web World Wide
+D:World Web Window
+Correct:A
 
 Category:Tech
 Difficulty:Easy
 Question:Which of the following is a web browser?
 A:Chrome
-B:Windows
-C:Linux
-D:Photoshop
-Correct:A
-
-Category:Tech
-Difficulty:Easy
-Question:What does GUI stand for?
-A:Graphical User Interface
-B:General User Input
-C:Graphical Unique Identifier
-D:General Unit Interface
-Correct:A
-
-Category:Tech
-Difficulty:Easy
-Question:Which of these is a type of computer network?
-A:LAN
-B:RAM
-C:USB
+B:Linux
+C:Excel
 D:CPU
 Correct:A
 
 Category:Tech
 Difficulty:Easy
-Question:Which of these devices is used for output?
-A:Keyboard
-B:Mouse
-C:Monitor
-D:Scanner
+Question:What is the use of a mouse?
+A:Type text
+B:Print documents
+C:Point and click
+D:Store data
 Correct:C
 
 Category:Tech
 Difficulty:Medium
-Question:Which company owns Android?
-A:Apple
-B:Microsoft
-C:Google
-D:Oracle
-Correct:C
-
-Category:Tech
-Difficulty:Medium
-Question:What is the main language used for styling web pages?
-A:HTML
-B:Python
-C:CSS
-D:Java
-Correct:C
-
-Category:Tech
-Difficulty:Medium
-Question:Which programming language is often used for Data Science?
-A:Swift
-B:C++
-C:Python
-D:PHP
-Correct:C
-
-Category:Tech
-Difficulty:Medium
-Question:What does 'HTTP' stand for?
-A:High Text Transfer Protocol
-B:Hypertext Transfer Protocol
-C:Hyperlink Terminal Test Program
-D:High Tech Transmission Process
+Question:What is the difference between RAM and ROM?
+A:RAM is permanent, ROM is temporary
+B:RAM is volatile, ROM is non-volatile
+C:RAM is slower than ROM
+D:RAM is only for storage
 Correct:B
 
 Category:Tech
 Difficulty:Medium
-Question:In computer hardware, what is the 'Motherboard'?
-A:The power supply
-B:The main circuit board
-C:The cooling system
-D:The monitor screen
+Question:What is the purpose of an IP address?
+A:Store data
+B:Identify devices on a network
+C:Run programs
+D:Encrypt files
 Correct:B
 
 Category:Tech
 Difficulty:Medium
-Question:Which of these is a 'Cloud Storage' service?
-A:Dropbox
-B:Photoshop
-C:Excel
-D:Windows
+Question:What is a database?
+A:A hardware device
+B:A structured collection of data
+C:A programming language
+D:A network cable
+Correct:B
+
+Category:Tech
+Difficulty:Medium
+Question:What is the difference between hardware and software?
+A:Hardware is physical, software is digital
+B:Hardware is digital, software is physical
+C:Both are physical
+D:Both are software
 Correct:A
 
 Category:Tech
 Difficulty:Medium
-Question:What is the binary representation of the decimal number 5?
-A:101
-B:110
-C:011
-D:111
+Question:What is the function of a compiler?
+A:Execute programs directly
+B:Convert source code to machine code
+C:Store data
+D:Design UI
+Correct:B
+
+Category:Tech
+Difficulty:Medium
+Question:What is the difference between HTTP and HTTPS?
+A:HTTPS is slower
+B:HTTPS is secure
+C:HTTP is encrypted
+D:No difference
+Correct:B
+
+Category:Tech
+Difficulty:Medium
+Question:What is cloud computing?
+A:Using internet-based servers
+B:Storing data in RAM
+C:Using only local storage
+D:Offline computing
 Correct:A
 
 Category:Tech
 Difficulty:Medium
-Question:Which company developed the Windows operating system?
-A:Apple
-B:Microsoft
-C:Google
-D:IBM
+Question:What is an algorithm?
+A:A type of hardware
+B:A step-by-step procedure to solve a problem
+C:A database
+D:A network device
 Correct:B
 
 Category:Tech
 Difficulty:Medium
-Question:Which of the following is a type of malware?
-A:Firewall
-B:Trojan Horse
-C:Router
-D:SSD
+Question:What is the use of DNS?
+A:Store passwords
+B:Translate domain names to IP addresses
+C:Encrypt data
+D:Connect hardware
 Correct:B
 
 Category:Tech
 Difficulty:Medium
-Question:Which programming paradigm does C++ support?
-A:Procedural only
-B:Object-Oriented only
-C:Functional only
-D:Procedural and Object-Oriented
-Correct:D
+Question:What is Object-Oriented Programming?
+A:Programming with only functions
+B:Programming based on objects and classes
+C:Programming without logic
+D:Hardware programming
+Correct:B
 
 Category:Tech
 Difficulty:Hard
-Question:What is the port number for HTTPS?
-A:80
-B:21
-C:443
-D:25
+Question:What is the main difference between TCP and UDP?
+A:TCP is faster
+B:UDP is reliable
+C:TCP is connection-oriented, UDP is connectionless
+D:No difference
 Correct:C
 
 Category:Tech
 Difficulty:Hard
-Question:What does 'SQL' stand for?
-A:Standard Query Language
-B:Structured Query Language
-C:Sequential Query List
-D:Simple Quantified Logic
+Question:What is normalization in databases?
+A:Storing duplicate data
+B:Organizing data to reduce redundancy
+C:Deleting all data
+D:Encrypting data
 Correct:B
 
 Category:Tech
 Difficulty:Hard
-Question:Which protocol is used to send emails?
-A:FTP
-B:SMTP
-C:HTTP
-D:SNMP
+Question:What is the time complexity of binary search?
+A:O(n)
+B:O(log n)
+C:O(n^2)
+D:O(1)
 Correct:B
 
 Category:Tech
 Difficulty:Hard
-Question:What does 'API' stand for?
-A:Application Programming Interface
-B:Automatic Processing Information
-C:Advanced Program Integration
-D:Array Programming Index
+Question:What is blockchain?
+A:A type of database
+B:A distributed ledger system
+C:A programming language
+D:A network cable
+Correct:B
+
+Category:Tech
+Difficulty:Hard
+Question:What is multithreading?
+A:Running one task
+B:Running multiple threads simultaneously
+C:Deleting threads
+D:Stopping processes
+Correct:B
+
+Category:Tech
+Difficulty:Hard
+Question:What is the difference between stack and heap memory?
+A:Stack is dynamic, heap is static
+B:Stack stores local variables, heap stores dynamic memory
+C:Both are same
+D:Heap is faster than stack
+Correct:B
+
+Category:Tech
+Difficulty:Hard
+Question:What is REST API?
+A:A database system
+B:An architectural style for web services
+C:A programming language
+D:A hardware device
+Correct:B
+
+Category:Tech
+Difficulty:Hard
+Question:What is virtualization?
+A:Running multiple OS on one machine
+B:Deleting OS
+C:Using only hardware
+D:Internet browsing
 Correct:A
 
 Category:Tech
 Difficulty:Hard
-Question:What is 'Open Source' software?
-A:Software that is free to buy
-B:Software with source code available to the public
-C:Software that only works on Linux
-D:Software without a user interface
+Question:What is CAP theorem?
+A:Network security rule
+B:Trade-off between consistency, availability, partition tolerance
+C:Programming syntax
+D:Storage format
+Correct:B
+
+Category:Tech
+Difficulty:Hard
+Question:What is public key cryptography?
+A:Single key encryption
+B:Encryption using public and private keys
+C:No encryption
+D:Data storage
 Correct:B
 
 Category:Physics
 Difficulty:Easy
-Question:What is the SI unit of mass?
-A:Gram
-B:Kilogram
-C:Newton
-D:Joule
-Correct:B
-
-Category:Physics
-Difficulty:Easy
-Question:Which phenomenon causes a pencil to appear bent in water?
-A:Reflection
-B:Refraction
-C:Diffraction
-D:Absorption
-Correct:B
-
-Category:Physics
-Difficulty:Medium
-Question:What is the formula for kinetic energy?
-A:KE = 1/2 mv²
-B:KE = mv²
-C:KE = mgh
-D:KE = F × d
+Question:What is the SI unit of force?
+A:Newton
+B:Joule
+C:Watt
+D:Pascal
 Correct:A
 
 Category:Physics
-Difficulty:Medium
-Question:Which law states that energy cannot be created or destroyed?
-A:Newton's First Law
-B:Law of Conservation of Energy
-C:Ohm's Law
-D:Hooke's Law
-Correct:B
-
-Category:Physics
-Difficulty:Hard
+Difficulty:Easy
 Question:What is the speed of light in vacuum?
-A:3 × 10⁶ m/s
-B:3 × 10⁸ m/s
-C:3 × 10¹⁰ m/s
-D:3 × 10⁴ m/s
+A:3 × 10^8 m/s
+B:3 × 10^6 m/s
+C:3 × 10^5 m/s
+D:3 × 10^7 m/s
+Correct:A
+
+Category:Physics
+Difficulty:Easy
+Question:Which instrument is used to measure temperature?
+A:Barometer
+B:Thermometer
+C:Ammeter
+D:Voltmeter
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:What type of energy is stored in a stretched spring?
+A:Kinetic energy
+B:Potential energy
+C:Thermal energy
+D:Electrical energy
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:What is the unit of electric current?
+A:Volt
+B:Ampere
+C:Ohm
+D:Coulomb
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:Which force pulls objects toward Earth?
+A:Magnetic force
+B:Gravitational force
+C:Frictional force
+D:Electric force
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:What is the SI unit of energy?
+A:Newton
+B:Joule
+C:Watt
+D:Pascal
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:What device is used to measure electric current?
+A:Voltmeter
+B:Ammeter
+C:Ohmmeter
+D:Thermometer
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:Which form of energy does a moving object have?
+A:Potential energy
+B:Kinetic energy
+C:Chemical energy
+D:Nuclear energy
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:What is the force that opposes motion?
+A:Gravity
+B:Friction
+C:Tension
+D:Magnetism
+Correct:B
+
+Category:Physics
+Difficulty:Medium
+Question:What is the formula for force?
+A:F = ma
+B:F = mv
+C:F = m/a
+D:F = ma^2
+Correct:A
+
+Category:Physics
+Difficulty:Medium
+Question:What is the unit of power?
+A:Joule
+B:Newton
+C:Watt
+D:Pascal
+Correct:C
+
+Category:Physics
+Difficulty:Medium
+Question:What is Ohm's Law?
+A:V = IR
+B:V = I/R
+C:V = IR^2
+D:V = I^2R
+Correct:A
+
+Category:Physics
+Difficulty:Medium
+Question:What is the acceleration due to gravity on Earth?
+A:9.8 m/s^2
+B:10 m/s
+C:9.8 m/s
+D:8.9 m/s^2
+Correct:A
+
+Category:Physics
+Difficulty:Medium
+Question:Which law states that every action has an equal and opposite reaction?
+A:First Law
+B:Second Law
+C:Third Law
+D:Law of Gravitation
+Correct:C
+
+Category:Physics
+Difficulty:Medium
+Question:What is the unit of pressure?
+A:Pascal
+B:Newton
+C:Joule
+D:Watt
+Correct:A
+
+Category:Physics
+Difficulty:Medium
+Question:What is momentum?
+A:Force × distance
+B:Mass × velocity
+C:Velocity × time
+D:Force × time
+Correct:B
+
+Category:Physics
+Difficulty:Medium
+Question:What type of wave is light?
+A:Mechanical wave
+B:Longitudinal wave
+C:Electromagnetic wave
+D:Sound wave
+Correct:C
+
+Category:Physics
+Difficulty:Medium
+Question:What is the SI unit of frequency?
+A:Hertz
+B:Newton
+C:Joule
+D:Volt
+Correct:A
+
+Category:Physics
+Difficulty:Medium
+Question:What is work done?
+A:Force × time
+B:Force × distance
+C:Mass × velocity
+D:Energy ÷ time
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:What is the formula for kinetic energy?
+A:KE = 1/2 mv^2
+B:KE = mv
+C:KE = mgh
+D:KE = Fd
+Correct:A
+
+Category:Physics
+Difficulty:Hard
+Question:What is the formula for potential energy?
+A:PE = mv^2
+B:PE = mgh
+C:PE = Fd
+D:PE = ma
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:What is the formula for wave speed?
+A:v = fλ
+B:v = f/λ
+C:v = λ/f
+D:v = ft
+Correct:A
+
+Category:Physics
+Difficulty:Hard
+Question:What is the unit of electric resistance?
+A:Volt
+B:Ohm
+C:Ampere
+D:Watt
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:What is the formula for pressure?
+A:P = F/A
+B:P = FA
+C:P = A/F
+D:P = F × A
+Correct:A
+
+Category:Physics
+Difficulty:Hard
+Question:What is the law of conservation of energy?
+A:Energy is created
+B:Energy is destroyed
+C:Energy cannot be created or destroyed
+D:Energy decreases
+Correct:C
+
+Category:Physics
+Difficulty:Hard
+Question:What is the formula for density?
+A:ρ = m/V
+B:ρ = V/m
+C:ρ = mV
+D:ρ = m + V
+Correct:A
+
+Category:Physics
+Difficulty:Hard
+Question:What is angular velocity measured in?
+A:m/s
+B:rad/s
+C:N
+D:J
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:What is the SI unit of capacitance?
+A:Ohm
+B:Farad
+C:Henry
+D:Tesla
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:What is Planck’s constant used for?
+A:Gravity
+B:Quantum energy calculations
+C:Motion
+D:Heat transfer
 Correct:B
 
 Category:Biology
 Difficulty:Easy
-Question:What is the basic structural and functional unit of life?
-A:Organ
+Question:What is the basic unit of life?
+A:Atom
 B:Cell
 C:Tissue
-D:Organism
+D:Organ
 Correct:B
 
 Category:Biology
 Difficulty:Easy
-Question:Which organelle is known as the "powerhouse" of the cell?
-A:Nucleus
-B:Mitochondria
-C:Ribosome
-D:Endoplasmic Reticulum
+Question:Which organ pumps blood in the human body?
+A:Lungs
+B:Brain
+C:Heart
+D:Liver
+Correct:C
+
+Category:Biology
+Difficulty:Easy
+Question:What is the process by which plants make food?
+A:Respiration
+B:Photosynthesis
+C:Digestion
+D:Transpiration
 Correct:B
 
 Category:Biology
-Difficulty:Medium
-Question:How many chambers are in the human heart?
-A:2
-B:3
-C:4
-D:5
+Difficulty:Easy
+Question:Which gas do humans need to breathe?
+A:Carbon dioxide
+B:Oxygen
+C:Nitrogen
+D:Hydrogen
+Correct:B
+
+Category:Biology
+Difficulty:Easy
+Question:What part of the plant conducts photosynthesis?
+A:Root
+B:Stem
+C:Leaf
+D:Flower
+Correct:C
+
+Category:Biology
+Difficulty:Easy
+Question:Which organ is responsible for thinking?
+A:Heart
+B:Liver
+C:Brain
+D:Kidney
+Correct:C
+
+Category:Biology
+Difficulty:Easy
+Question:What is the liquid part of blood called?
+A:Plasma
+B:Cells
+C:Platelets
+D:Tissue
+Correct:A
+
+Category:Biology
+Difficulty:Easy
+Question:Which vitamin is produced when skin is exposed to sunlight?
+A:Vitamin A
+B:Vitamin B
+C:Vitamin C
+D:Vitamin D
+Correct:D
+
+Category:Biology
+Difficulty:Easy
+Question:Which organ helps in breathing?
+A:Heart
+B:Lungs
+C:Stomach
+D:Kidney
+Correct:B
+
+Category:Biology
+Difficulty:Easy
+Question:What is the largest organ in the human body?
+A:Heart
+B:Liver
+C:Skin
+D:Brain
 Correct:C
 
 Category:Biology
 Difficulty:Medium
-Question:Which molecule carries genetic information?
-A:ATP
-B:DNA
-C:RNA
-D:Protein
+Question:What is DNA?
+A:A protein
+B:A genetic material
+C:A cell organelle
+D:A hormone
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:Which organelle is known as the powerhouse of the cell?
+A:Nucleus
+B:Ribosome
+C:Mitochondria
+D:Chloroplast
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:What is the function of red blood cells?
+A:Fight infection
+B:Clot blood
+C:Carry oxygen
+D:Produce hormones
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:Which system controls body activities?
+A:Digestive system
+B:Nervous system
+C:Respiratory system
+D:Circulatory system
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:What is the process of cell division called?
+A:Respiration
+B:Mitosis
+C:Photosynthesis
+D:Digestion
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:Which blood cells help fight infection?
+A:Red blood cells
+B:White blood cells
+C:Platelets
+D:Plasma
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:What is the function of the kidney?
+A:Pump blood
+B:Filter waste from blood
+C:Produce oxygen
+D:Control movement
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:What is an ecosystem?
+A:A single organism
+B:A group of tissues
+C:Interaction of living and non-living things
+D:A type of cell
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:Which part of the cell contains genetic material?
+A:Cytoplasm
+B:Nucleus
+C:Cell membrane
+D:Ribosome
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:What is the function of chlorophyll?
+A:Absorb sunlight
+B:Transport water
+C:Store energy
+D:Produce oxygen
+Correct:A
+
+Category:Biology
+Difficulty:Hard
+Question:What is the structure of DNA called?
+A:Single helix
+B:Double helix
+C:Triple helix
+D:Circular helix
 Correct:B
 
 Category:Biology
 Difficulty:Hard
-Question:Which part of the brain controls balance and coordination?
-A:Cerebrum
-B:Cerebellum
-C:Brainstem
-D:Hypothalamus
+Question:What is the function of enzymes?
+A:Slow reactions
+B:Speed up chemical reactions
+C:Store energy
+D:Carry oxygen
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:What is osmosis?
+A:Movement of solute
+B:Movement of water across a semi-permeable membrane
+C:Cell division
+D:Energy production
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:What is homeostasis?
+A:Growth of cells
+B:Maintaining internal balance
+C:Energy production
+D:Cell death
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:What is the function of ribosomes?
+A:Protein synthesis
+B:Energy production
+C:DNA storage
+D:Waste removal
+Correct:A
+
+Category:Biology
+Difficulty:Hard
+Question:What is natural selection?
+A:Random process
+B:Survival of the fittest
+C:Cell division
+D:Energy transfer
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:What is the role of ATP?
+A:Store genetic information
+B:Provide energy to cells
+C:Carry oxygen
+D:Control movement
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:What is diffusion?
+A:Movement of particles from high to low concentration
+B:Movement of water only
+C:Cell division
+D:Energy storage
+Correct:A
+
+Category:Biology
+Difficulty:Hard
+Question:What is the function of the cell membrane?
+A:Control entry and exit of substances
+B:Produce energy
+C:Store DNA
+D:Synthesize proteins
+Correct:A
+
+Category:Biology
+Difficulty:Hard
+Question:What is a gene?
+A:A type of protein
+B:A segment of DNA
+C:A cell
+D:A tissue
 Correct:B
 
 Category:Chemistry
 Difficulty:Easy
-Question:What is the chemical symbol for Hydrogen?
-A:H
-B:He
-C:Hy
-D:Hd
+Question:What is the chemical symbol for water?
+A:H2O
+B:O2
+C:CO2
+D:H2
 Correct:A
 
 Category:Chemistry
 Difficulty:Easy
-Question:What is the chemical symbol for Gold?
-A:Au
-B:Ag
-C:Gd
-D:Ga
-Correct:A
-
-Category:Chemistry
-Difficulty:Medium
-Question:Which element has the atomic number 1?
-A:Helium
-B:Oxygen
-C:Hydrogen
-D:Carbon
-Correct:C
-
-Category:Chemistry
-Difficulty:Medium
-Question:What is the pH of pure water?
+Question:What is the pH value of pure water?
 A:5
 B:7
 C:9
@@ -350,26 +827,269 @@ D:14
 Correct:B
 
 Category:Chemistry
+Difficulty:Easy
+Question:Which gas do plants absorb during photosynthesis?
+A:Oxygen
+B:Nitrogen
+C:Carbon dioxide
+D:Hydrogen
+Correct:C
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the atomic number of hydrogen?
+A:1
+B:2
+C:3
+D:4
+Correct:A
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the chemical symbol for sodium?
+A:Na
+B:So
+C:Sd
+D:N
+Correct:A
+
+Category:Chemistry
+Difficulty:Easy
+Question:Which state of matter has a definite shape and volume?
+A:Liquid
+B:Gas
+C:Solid
+D:Plasma
+Correct:C
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the center of an atom called?
+A:Electron
+B:Proton
+C:Nucleus
+D:Neutron
+Correct:C
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the chemical symbol for oxygen?
+A:O
+B:Ox
+C:Og
+D:O2
+Correct:A
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the most abundant gas in Earth's atmosphere?
+A:Oxygen
+B:Carbon dioxide
+C:Nitrogen
+D:Hydrogen
+Correct:C
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the boiling point of water at standard pressure?
+A:50°C
+B:100°C
+C:150°C
+D:200°C
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is the atomic number?
+A:Number of neutrons
+B:Number of protons
+C:Number of electrons
+D:Mass number
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is the formula for carbon dioxide?
+A:CO
+B:CO2
+C:C2O
+D:O2C
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What type of bond involves sharing electrons?
+A:Ionic bond
+B:Covalent bond
+C:Metallic bond
+D:Hydrogen bond
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is the pH of a strong acid?
+A:7
+B:>7
+C:<7
+D:14
+Correct:C
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is Avogadro's number?
+A:6.022 × 10^23
+B:3 × 10^8
+C:9.8
+D:1.6 × 10^-19
+Correct:A
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is the molar mass of water?
+A:16 g/mol
+B:18 g/mol
+C:20 g/mol
+D:22 g/mol
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is oxidation?
+A:Gain of electrons
+B:Loss of electrons
+C:Gain of protons
+D:Loss of neutrons
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is reduction?
+A:Loss of electrons
+B:Gain of electrons
+C:Loss of energy
+D:Gain of protons
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What type of reaction is combustion?
+A:Endothermic
+B:Exothermic
+C:Neutral
+D:Reversible
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is the periodic table?
+A:List of compounds
+B:Arrangement of elements
+C:List of reactions
+D:Energy chart
+Correct:B
+
+Category:Chemistry
 Difficulty:Hard
-Question:Who created the first version of the periodic table?
-A:Dmitri Mendeleev
-B:Marie Curie
-C:Antoine Lavoisier
-D:John Dalton
+Question:What is the ideal gas equation?
+A:PV = nRT
+B:P = VRT
+C:PV = RT
+D:PVT = nR
+Correct:A
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the unit of molarity?
+A:mol
+B:mol/L
+C:g/mol
+D:L/mol
+Correct:B
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the oxidation state of oxygen in most compounds?
+A:-1
+B:-2
+C:+1
+D:+2
+Correct:B
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the enthalpy change of an exothermic reaction?
+A:Positive
+B:Negative
+C:Zero
+D:Infinite
+Correct:B
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is Le Chatelier’s principle?
+A:Reaction speed law
+B:Equilibrium shift due to changes
+C:Energy conservation
+D:Bond formation
+Correct:B
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the pH of a strong base?
+A:<7
+B:=7
+C:>7
+D:0
+Correct:C
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is a catalyst?
+A:Slows reaction
+B:Increases reaction rate without being consumed
+C:Stops reaction
+D:Changes product
+Correct:B
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is hybridization in chemistry?
+A:Mixing atomic orbitals
+B:Mixing compounds
+C:Breaking bonds
+D:Energy transfer
+Correct:A
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the unit of entropy?
+A:J/mol·K
+B:J
+C:K
+D:mol
+Correct:A
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is an isomer?
+A:Same formula, different structure
+B:Different formula, same structure
+C:Same atoms
+D:Same mass only
 Correct:A
 
 Category:Maths
 Difficulty:Easy
-Question:What is 7 + 5?
-A:11
-B:12
-C:13
-D:14
-Correct:B
+Question:What is 5 + 3?
+A:6
+B:7
+C:8
+D:9
+Correct:C
 
 Category:Maths
 Difficulty:Easy
-Question:What is 10 − 4?
+Question:What is 10 - 4?
 A:5
 B:6
 C:7
@@ -377,28 +1097,253 @@ D:8
 Correct:B
 
 Category:Maths
-Difficulty:Medium
-Question:What is 2⁵?
+Difficulty:Easy
+Question:What is 6 × 2?
 A:10
-B:16
-C:32
-D:64
+B:12
+C:14
+D:16
+Correct:B
+
+Category:Maths
+Difficulty:Easy
+Question:What is 15 ÷ 3?
+A:3
+B:4
+C:5
+D:6
+Correct:C
+
+Category:Maths
+Difficulty:Easy
+Question:What is the square of 4?
+A:8
+B:12
+C:16
+D:20
+Correct:C
+
+Category:Maths
+Difficulty:Easy
+Question:What is 9 + 6?
+A:14
+B:15
+C:16
+D:17
+Correct:B
+
+Category:Maths
+Difficulty:Easy
+Question:What is 7 × 3?
+A:20
+B:21
+C:24
+D:27
+Correct:B
+
+Category:Maths
+Difficulty:Easy
+Question:What is 20 ÷ 5?
+A:2
+B:3
+C:4
+D:5
+Correct:C
+
+Category:Maths
+Difficulty:Easy
+Question:What is the value of 2^3?
+A:6
+B:8
+C:9
+D:10
+Correct:B
+
+Category:Maths
+Difficulty:Easy
+Question:What is 12 + 8?
+A:18
+B:19
+C:20
+D:21
 Correct:C
 
 Category:Maths
 Difficulty:Medium
-Question:What is the value of Pi (π) to two decimal places?
-A:3.12
-B:3.14
-C:3.16
-D:3.18
+Question:What is the value of x in 2x + 4 = 10?
+A:2
+B:3
+C:4
+D:5
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:What is the area of a rectangle with length 5 and width 3?
+A:8
+B:10
+C:15
+D:20
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is the square root of 81?
+A:7
+B:8
+C:9
+D:10
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is the value of 3^4?
+A:27
+B:64
+C:81
+D:12
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is the perimeter of a square with side 6?
+A:12
+B:18
+C:24
+D:30
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is 25% of 200?
+A:25
+B:40
+C:50
+D:75
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is the value of x in x/2 = 6?
+A:8
+B:10
+C:12
+D:14
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is the mean of 2, 4, 6, 8?
+A:4
+B:5
+C:6
+D:7
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:What is 7^2?
+A:42
+B:49
+C:56
+D:63
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:What is the area of a triangle with base 10 and height 5?
+A:25
+B:30
+C:35
+D:50
+Correct:A
+
+Category:Maths
+Difficulty:Hard
+Question:What is the solution to x^2 - 4 = 0?
+A:x = ±2
+B:x = 4
+C:x = -4
+D:x = 0
+Correct:A
+
+Category:Maths
+Difficulty:Hard
+Question:What is the value of sin(90°)?
+A:0
+B:1
+C:-1
+D:0.5
 Correct:B
 
 Category:Maths
 Difficulty:Hard
-Question:What is the derivative of x²?
+Question:What is the derivative of x^2?
 A:x
 B:2x
-C:x²
+C:x^2
 D:2
+Correct:B
+
+Category:Maths
+Difficulty:Hard
+Question:What is the value of log10(100)?
+A:1
+B:2
+C:10
+D:100
+Correct:B
+
+Category:Maths
+Difficulty:Hard
+Question:What is the sum of angles in a triangle?
+A:90°
+B:180°
+C:270°
+D:360°
+Correct:B
+
+Category:Maths
+Difficulty:Hard
+Question:What is the formula for the area of a circle?
+A:πr
+B:2πr
+C:πr^2
+D:r^2
+Correct:C
+
+Category:Maths
+Difficulty:Hard
+Question:What is the value of 1/x when x = 0?
+A:0
+B:1
+C:Undefined
+D:Infinity
+Correct:C
+
+Category:Maths
+Difficulty:Hard
+Question:What is the solution of 2x - 6 = 0?
+A:2
+B:3
+C:4
+D:6
+Correct:B
+
+Category:Maths
+Difficulty:Hard
+Question:What is the slope of the line y = 3x + 2?
+A:2
+B:3
+C:5
+D:1
+Correct:B
+
+Category:Maths
+Difficulty:Hard
+Question:What is the value of cos(0°)?
+A:0
+B:1
+C:-1
+D:0.5
 Correct:B
