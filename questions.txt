@@ -1,1349 +1,1204 @@
-Category:Tech
-Difficulty:Easy
-Question:What does CPU stand for?
+CATEGORY:Tech
+DIFFICULTY:Easy
+Q:What does CPU stand for?
 A:Central Processing Unit
 B:Computer Personal Unit
-C:Central Program Utility
-D:Control Processing Unit
-Correct:A
+C:Core Processing Utility
+D:Central Program Unit
+ANS:A
 
-Category:Tech
-Difficulty:Easy
-Question:What is the main function of RAM?
-A:Store files permanently
-B:Execute temporary data for programs
-C:Control hardware devices
-D:Display graphics
-Correct:B
-
-Category:Tech
-Difficulty:Easy
-Question:What does HTML stand for?
-A:Hyper Text Markup Language
-B:High Tech Machine Learning
-C:Hyperlinks Text Management Language
-D:Home Tool Markup Language
-Correct:A
-
-Category:Tech
-Difficulty:Easy
-Question:What is the full form of URL?
-A:Uniform Resource Locator
-B:Universal Reference Link
-C:Uniform Register Link
-D:User Resource Locator
-Correct:A
-
-Category:Tech
-Difficulty:Easy
-Question:Which device is used to input text into a computer?
-A:Monitor
-B:Printer
-C:Keyboard
-D:Speaker
-Correct:C
-
-Category:Tech
-Difficulty:Easy
-Question:What is an operating system?
-A:A type of hardware
-B:A program that manages computer resources
-C:A storage device
-D:A type of virus
-Correct:B
-
-Category:Tech
-Difficulty:Easy
-Question:Which of the following is a programming language?
-A:Windows
-B:Python
-C:Google
-D:Keyboard
-Correct:B
-
-Category:Tech
-Difficulty:Easy
-Question:What does “www” stand for?
-A:World Wide Web
-B:Wide World Web
-C:Web World Wide
-D:World Web Window
-Correct:A
-
-Category:Tech
-Difficulty:Easy
-Question:Which of the following is a web browser?
-A:Chrome
+DIFFICULTY:Easy
+Q:Which of the following is an operating system?
+A:Python
 B:Linux
-C:Excel
-D:CPU
-Correct:A
+C:Java
+D:HTML
+ANS:B
 
-Category:Tech
-Difficulty:Easy
-Question:What is the use of a mouse?
-A:Type text
-B:Print documents
-C:Point and click
-D:Store data
-Correct:C
+DIFFICULTY:Easy
+Q:What does HTML stand for?
+A:HyperText Markup Language
+B:HighText Machine Language
+C:HyperTransfer Markup Logic
+D:HyperText Modern Language
+ANS:A
 
-Category:Tech
-Difficulty:Medium
-Question:What is the difference between RAM and ROM?
-A:RAM is permanent, ROM is temporary
-B:RAM is volatile, ROM is non-volatile
-C:RAM is slower than ROM
-D:RAM is only for storage
-Correct:B
+DIFFICULTY:Easy
+Q:Which device connects a computer to the internet wirelessly?
+A:Ethernet cable
+B:Router
+C:Monitor
+D:RAM stick
+ANS:B
 
-Category:Tech
-Difficulty:Medium
-Question:What is the purpose of an IP address?
-A:Store data
-B:Identify devices on a network
-C:Run programs
-D:Encrypt files
-Correct:B
+DIFFICULTY:Easy
+Q:What does RAM stand for?
+A:Random Access Memory
+B:Read and Modify
+C:Runtime Allocated Memory
+D:Rapid Access Module
+ANS:A
 
-Category:Tech
-Difficulty:Medium
-Question:What is a database?
-A:A hardware device
-B:A structured collection of data
-C:A programming language
-D:A network cable
-Correct:B
+DIFFICULTY:Easy
+Q:Which of the following is NOT a programming language?
+A:Python
+B:Java
+C:HTTP
+D:C++
+ANS:C
 
-Category:Tech
-Difficulty:Medium
-Question:What is the difference between hardware and software?
-A:Hardware is physical, software is digital
-B:Hardware is digital, software is physical
-C:Both are physical
-D:Both are software
-Correct:A
+DIFFICULTY:Easy
+Q:What symbol is used in every email address?
+A:#
+B:@
+C:&
+D:%
+ANS:B
 
-Category:Tech
-Difficulty:Medium
-Question:What is the function of a compiler?
-A:Execute programs directly
-B:Convert source code to machine code
-C:Store data
-D:Design UI
-Correct:B
+DIFFICULTY:Easy
+Q:What does USB stand for?
+A:Universal Serial Bus
+B:Unified System Bridge
+C:Universal Storage Block
+D:Upstream Signal Buffer
+ANS:A
 
-Category:Tech
-Difficulty:Medium
-Question:What is the difference between HTTP and HTTPS?
-A:HTTPS is slower
-B:HTTPS is secure
-C:HTTP is encrypted
-D:No difference
-Correct:B
+DIFFICULTY:Easy
+Q:Which company created the Windows operating system?
+A:Apple
+B:Google
+C:Microsoft
+D:IBM
+ANS:C
 
-Category:Tech
-Difficulty:Medium
-Question:What is cloud computing?
-A:Using internet-based servers
-B:Storing data in RAM
-C:Using only local storage
-D:Offline computing
-Correct:A
+DIFFICULTY:Easy
+Q:What is the full form of URL?
+A:Uniform Resource Locator
+B:Universal Record Link
+C:Unified Routing Logic
+D:Uniform Relay Link
+ANS:A
 
-Category:Tech
-Difficulty:Medium
-Question:What is an algorithm?
-A:A type of hardware
-B:A step-by-step procedure to solve a problem
-C:A database
-D:A network device
-Correct:B
+DIFFICULTY:Medium
+Q:What does HTTP stand for?
+A:HyperText Transfer Protocol
+B:HighText Transfer Process
+C:HyperTransit Text Port
+D:HyperText Terminal Port
+ANS:A
 
-Category:Tech
-Difficulty:Medium
-Question:What is the use of DNS?
-A:Store passwords
-B:Translate domain names to IP addresses
-C:Encrypt data
-D:Connect hardware
-Correct:B
+DIFFICULTY:Medium
+Q:Which data structure uses LIFO order?
+A:Queue
+B:Stack
+C:Array
+D:Linked List
+ANS:B
 
-Category:Tech
-Difficulty:Medium
-Question:What is Object-Oriented Programming?
-A:Programming with only functions
-B:Programming based on objects and classes
-C:Programming without logic
-D:Hardware programming
-Correct:B
+DIFFICULTY:Medium
+Q:What is the binary representation of decimal 10?
+A:1100
+B:1010
+C:1001
+D:0110
+ANS:B
 
-Category:Tech
-Difficulty:Hard
-Question:What is the main difference between TCP and UDP?
-A:TCP is faster
-B:UDP is reliable
-C:TCP is connection-oriented, UDP is connectionless
-D:No difference
-Correct:C
+DIFFICULTY:Medium
+Q:Which protocol is used to send emails?
+A:FTP
+B:SMTP
+C:HTTP
+D:SSH
+ANS:B
 
-Category:Tech
-Difficulty:Hard
-Question:What is normalization in databases?
-A:Storing duplicate data
-B:Organizing data to reduce redundancy
-C:Deleting all data
-D:Encrypting data
-Correct:B
+DIFFICULTY:Medium
+Q:What does OOP stand for in programming?
+A:Object-Oriented Programming
+B:Open Output Processing
+C:Optimized Operational Protocol
+D:Object Order Protocol
+ANS:A
 
-Category:Tech
-Difficulty:Hard
-Question:What is the time complexity of binary search?
+DIFFICULTY:Medium
+Q:Which layer of the OSI model handles routing?
+A:Transport
+B:Data Link
+C:Network
+D:Session
+ANS:C
+
+DIFFICULTY:Medium
+Q:What is the main function of a compiler?
+A:Executes code line by line
+B:Translates high-level code to machine code
+C:Manages memory allocation
+D:Connects to the internet
+ANS:B
+
+DIFFICULTY:Medium
+Q:Which sorting algorithm has a worst-case time complexity of O(n squared)?
+A:Merge Sort
+B:Heap Sort
+C:Bubble Sort
+D:Quick Sort
+ANS:C
+
+DIFFICULTY:Medium
+Q:What is an IP address used for?
+A:Storing data
+B:Identifying a device on a network
+C:Running programs
+D:Encrypting files
+ANS:B
+
+DIFFICULTY:Medium
+Q:In C++, which keyword is used to define a class?
+A:struct
+B:define
+C:class
+D:type
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is the time complexity of binary search?
 A:O(n)
-B:O(log n)
-C:O(n^2)
+B:O(n log n)
+C:O(log n)
 D:O(1)
-Correct:B
+ANS:C
 
-Category:Tech
-Difficulty:Hard
-Question:What is blockchain?
-A:A type of database
-B:A distributed ledger system
-C:A programming language
-D:A network cable
-Correct:B
+DIFFICULTY:Hard
+Q:Which normal form eliminates transitive dependencies in a database?
+A:1NF
+B:2NF
+C:3NF
+D:BCNF
+ANS:C
 
-Category:Tech
-Difficulty:Hard
-Question:What is multithreading?
-A:Running one task
-B:Running multiple threads simultaneously
-C:Deleting threads
-D:Stopping processes
-Correct:B
+DIFFICULTY:Hard
+Q:What is a deadlock in operating systems?
+A:A program loop that never ends
+B:Two or more processes wait indefinitely for each other
+C:A memory overflow error
+D:A corrupted file system
+ANS:B
 
-Category:Tech
-Difficulty:Hard
-Question:What is the difference between stack and heap memory?
-A:Stack is dynamic, heap is static
-B:Stack stores local variables, heap stores dynamic memory
-C:Both are same
-D:Heap is faster than stack
-Correct:B
+DIFFICULTY:Hard
+Q:What does CISC stand for?
+A:Complex Instruction Set Computer
+B:Central Integrated System Circuit
+C:Compiled Instruction Set Code
+D:Common Interface for System Control
+ANS:A
 
-Category:Tech
-Difficulty:Hard
-Question:What is REST API?
-A:A database system
-B:An architectural style for web services
-C:A programming language
-D:A hardware device
-Correct:B
+DIFFICULTY:Hard
+Q:Which design pattern ensures only one instance of a class exists?
+A:Factory
+B:Observer
+C:Singleton
+D:Decorator
+ANS:C
 
-Category:Tech
-Difficulty:Hard
-Question:What is virtualization?
-A:Running multiple OS on one machine
-B:Deleting OS
-C:Using only hardware
-D:Internet browsing
-Correct:A
+DIFFICULTY:Hard
+Q:What is a race condition?
+A:Two programs competing in speed
+B:A bug from unpredictable execution order of threads
+C:A CPU benchmark test
+D:A network packet collision
+ANS:B
 
-Category:Tech
-Difficulty:Hard
-Question:What is CAP theorem?
-A:Network security rule
-B:Trade-off between consistency, availability, partition tolerance
-C:Programming syntax
-D:Storage format
-Correct:B
+DIFFICULTY:Hard
+Q:What does the CAP theorem state?
+A:A distributed system guarantees all three: Consistency Availability Partition tolerance
+B:A system can only guarantee two of: Consistency Availability Partition tolerance
+C:CPU performance scales linearly with cores
+D:Cache is always faster than RAM
+ANS:B
 
-Category:Tech
-Difficulty:Hard
-Question:What is public key cryptography?
-A:Single key encryption
-B:Encryption using public and private keys
-C:No encryption
-D:Data storage
-Correct:B
+DIFFICULTY:Hard
+Q:Which algorithm does Dijkstra shortest path use?
+A:Depth First Search
+B:Greedy approach with priority queue
+C:Dynamic Programming with recursion
+D:Breadth First Search only
+ANS:B
 
-Category:Physics
-Difficulty:Easy
-Question:What is the SI unit of force?
-A:Newton
+DIFFICULTY:Hard
+Q:What is virtual memory?
+A:RAM installed on the GPU
+B:Extension of RAM using disk storage to simulate more memory
+C:Cache memory near the CPU
+D:Memory used only by the OS kernel
+ANS:B
+
+DIFFICULTY:Hard
+Q:In networking, what does NAT stand for?
+A:Network Analysis Tool
+B:Node Address Table
+C:Network Address Translation
+D:Numeric Access Token
+ANS:C
+
+CATEGORY:Physics
+DIFFICULTY:Easy
+Q:What is the SI unit of force?
+A:Watt
 B:Joule
-C:Watt
+C:Newton
 D:Pascal
-Correct:A
+ANS:C
 
-Category:Physics
-Difficulty:Easy
-Question:What is the speed of light in vacuum?
-A:3 × 10^8 m/s
-B:3 × 10^6 m/s
-C:3 × 10^5 m/s
-D:3 × 10^7 m/s
-Correct:A
+DIFFICULTY:Easy
+Q:What is the approximate speed of light in a vacuum?
+A:3 x 10^6 m/s
+B:3 x 10^8 m/s
+C:3 x 10^10 m/s
+D:3 x 10^4 m/s
+ANS:B
 
-Category:Physics
-Difficulty:Easy
-Question:Which instrument is used to measure temperature?
-A:Barometer
-B:Thermometer
-C:Ammeter
-D:Voltmeter
-Correct:B
+DIFFICULTY:Easy
+Q:What type of energy does a moving object possess?
+A:Potential energy
+B:Chemical energy
+C:Kinetic energy
+D:Nuclear energy
+ANS:C
 
-Category:Physics
-Difficulty:Easy
-Question:What type of energy is stored in a stretched spring?
-A:Kinetic energy
-B:Potential energy
-C:Thermal energy
-D:Electrical energy
-Correct:B
+DIFFICULTY:Easy
+Q:What is the formula for speed?
+A:Speed = Force / Mass
+B:Speed = Distance / Time
+C:Speed = Mass x Acceleration
+D:Speed = Power / Force
+ANS:B
 
-Category:Physics
-Difficulty:Easy
-Question:What is the unit of electric current?
+DIFFICULTY:Easy
+Q:Which of these is NOT a state of matter?
+A:Solid
+B:Plasma
+C:Energy
+D:Gas
+ANS:C
+
+DIFFICULTY:Easy
+Q:What does a thermometer measure?
+A:Pressure
+B:Humidity
+C:Temperature
+D:Density
+ANS:C
+
+DIFFICULTY:Easy
+Q:Which force keeps planets in orbit around the sun?
+A:Magnetic force
+B:Friction
+C:Gravity
+D:Nuclear force
+ANS:C
+
+DIFFICULTY:Easy
+Q:What is the unit of electrical resistance?
 A:Volt
 B:Ampere
-C:Ohm
-D:Coulomb
-Correct:B
-
-Category:Physics
-Difficulty:Easy
-Question:Which force pulls objects toward Earth?
-A:Magnetic force
-B:Gravitational force
-C:Frictional force
-D:Electric force
-Correct:B
-
-Category:Physics
-Difficulty:Easy
-Question:What is the SI unit of energy?
-A:Newton
-B:Joule
 C:Watt
-D:Pascal
-Correct:B
+D:Ohm
+ANS:D
 
-Category:Physics
-Difficulty:Easy
-Question:What device is used to measure electric current?
-A:Voltmeter
-B:Ammeter
-C:Ohmmeter
-D:Thermometer
-Correct:B
+DIFFICULTY:Easy
+Q:Sound travels fastest through which medium?
+A:Vacuum
+B:Air
+C:Water
+D:Steel
+ANS:D
 
-Category:Physics
-Difficulty:Easy
-Question:Which form of energy does a moving object have?
-A:Potential energy
-B:Kinetic energy
-C:Chemical energy
-D:Nuclear energy
-Correct:B
+DIFFICULTY:Easy
+Q:What type of lens converges light rays?
+A:Concave
+B:Convex
+C:Plane
+D:Diverging
+ANS:B
 
-Category:Physics
-Difficulty:Easy
-Question:What is the force that opposes motion?
-A:Gravity
-B:Friction
-C:Tension
-D:Magnetism
-Correct:B
-
-Category:Physics
-Difficulty:Medium
-Question:What is the formula for force?
-A:F = ma
-B:F = mv
+DIFFICULTY:Medium
+Q:What is Newton's second law of motion?
+A:F = mv
+B:F = ma
 C:F = m/a
-D:F = ma^2
-Correct:A
+D:F = v/t
+ANS:B
 
-Category:Physics
-Difficulty:Medium
-Question:What is the unit of power?
+DIFFICULTY:Medium
+Q:Which phenomenon explains why the sky is blue?
+A:Refraction
+B:Reflection
+C:Rayleigh Scattering
+D:Diffraction
+ANS:C
+
+DIFFICULTY:Medium
+Q:What is the SI unit of power?
 A:Joule
 B:Newton
 C:Watt
 D:Pascal
-Correct:C
+ANS:C
 
-Category:Physics
-Difficulty:Medium
-Question:What is Ohm's Law?
-A:V = IR
-B:V = I/R
-C:V = IR^2
-D:V = I^2R
-Correct:A
+DIFFICULTY:Medium
+Q:Ohm's law states that V equals?
+A:I / R
+B:I x R
+C:R / I
+D:P / I
+ANS:B
 
-Category:Physics
-Difficulty:Medium
-Question:What is the acceleration due to gravity on Earth?
-A:9.8 m/s^2
-B:10 m/s
-C:9.8 m/s
-D:8.9 m/s^2
-Correct:A
+DIFFICULTY:Medium
+Q:What is the principle behind a transformer?
+A:Electromagnetic induction
+B:Static electricity
+C:Nuclear fission
+D:Photoelectric effect
+ANS:A
 
-Category:Physics
-Difficulty:Medium
-Question:Which law states that every action has an equal and opposite reaction?
-A:First Law
-B:Second Law
-C:Third Law
-D:Law of Gravitation
-Correct:C
+DIFFICULTY:Medium
+Q:What happens to the resistance of a conductor when temperature increases?
+A:Decreases
+B:Stays the same
+C:Increases
+D:Becomes zero
+ANS:C
 
-Category:Physics
-Difficulty:Medium
-Question:What is the unit of pressure?
-A:Pascal
-B:Newton
+DIFFICULTY:Medium
+Q:What is the unit of frequency?
+A:Meter
+B:Hertz
 C:Joule
-D:Watt
-Correct:A
+D:Newton
+ANS:B
 
-Category:Physics
-Difficulty:Medium
-Question:What is momentum?
-A:Force × distance
-B:Mass × velocity
-C:Velocity × time
-D:Force × time
-Correct:B
+DIFFICULTY:Medium
+Q:Which law states pressure and volume of gas are inversely proportional at constant temperature?
+A:Charles's Law
+B:Gay-Lussac's Law
+C:Boyle's Law
+D:Avogadro's Law
+ANS:C
 
-Category:Physics
-Difficulty:Medium
-Question:What type of wave is light?
-A:Mechanical wave
-B:Longitudinal wave
-C:Electromagnetic wave
-D:Sound wave
-Correct:C
+DIFFICULTY:Medium
+Q:What type of wave is a sound wave?
+A:Transverse
+B:Electromagnetic
+C:Longitudinal
+D:Surface
+ANS:C
 
-Category:Physics
-Difficulty:Medium
-Question:What is the SI unit of frequency?
-A:Hertz
-B:Newton
-C:Joule
-D:Volt
-Correct:A
+DIFFICULTY:Medium
+Q:What is the work done when force is perpendicular to displacement?
+A:Maximum
+B:Negative
+C:Zero
+D:Equal to force
+ANS:C
 
-Category:Physics
-Difficulty:Medium
-Question:What is work done?
-A:Force × time
-B:Force × distance
-C:Mass × velocity
-D:Energy ÷ time
-Correct:B
+DIFFICULTY:Hard
+Q:What is the escape velocity from Earth's surface approximately?
+A:7.9 km/s
+B:11.2 km/s
+C:15.0 km/s
+D:9.8 km/s
+ANS:B
 
-Category:Physics
-Difficulty:Hard
-Question:What is the formula for kinetic energy?
-A:KE = 1/2 mv^2
-B:KE = mv
-C:KE = mgh
-D:KE = Fd
-Correct:A
+DIFFICULTY:Hard
+Q:Which equation relates energy and mass in special relativity?
+A:E = mv squared
+B:E = mc
+C:E = mc squared
+D:E = half mv squared
+ANS:C
 
-Category:Physics
-Difficulty:Hard
-Question:What is the formula for potential energy?
-A:PE = mv^2
-B:PE = mgh
-C:PE = Fd
-D:PE = ma
-Correct:B
+DIFFICULTY:Hard
+Q:What is the principle of superposition in waves?
+A:Waves cannot occupy the same space
+B:Resultant displacement is the sum of individual wave displacements
+C:Waves always cancel each other out
+D:Faster waves absorb slower ones
+ANS:B
 
-Category:Physics
-Difficulty:Hard
-Question:What is the formula for wave speed?
-A:v = fλ
-B:v = f/λ
-C:v = λ/f
-D:v = ft
-Correct:A
+DIFFICULTY:Hard
+Q:What is Planck's constant approximately equal to?
+A:6.63 x 10^-34 Js
+B:6.63 x 10^-24 Js
+C:9.81 x 10^-34 Js
+D:3.14 x 10^-34 Js
+ANS:A
 
-Category:Physics
-Difficulty:Hard
-Question:What is the unit of electric resistance?
-A:Volt
-B:Ohm
-C:Ampere
-D:Watt
-Correct:B
+DIFFICULTY:Hard
+Q:What does the Heisenberg Uncertainty Principle state?
+A:Energy is always conserved
+B:Position and momentum of a particle cannot both be precisely known simultaneously
+C:Light behaves only as a wave
+D:Electrons orbit in fixed paths
+ANS:B
 
-Category:Physics
-Difficulty:Hard
-Question:What is the formula for pressure?
-A:P = F/A
-B:P = FA
-C:P = A/F
-D:P = F × A
-Correct:A
+DIFFICULTY:Hard
+Q:In a series circuit, which quantity remains the same across all components?
+A:Voltage
+B:Power
+C:Current
+D:Resistance
+ANS:C
 
-Category:Physics
-Difficulty:Hard
-Question:What is the law of conservation of energy?
-A:Energy is created
-B:Energy is destroyed
-C:Energy cannot be created or destroyed
-D:Energy decreases
-Correct:C
+DIFFICULTY:Hard
+Q:What is the Doppler effect?
+A:Change in wave frequency due to relative motion between source and observer
+B:Bending of light around obstacles
+C:Splitting of white light into colors
+D:Increase in wave amplitude over distance
+ANS:A
 
-Category:Physics
-Difficulty:Hard
-Question:What is the formula for density?
-A:ρ = m/V
-B:ρ = V/m
-C:ρ = mV
-D:ρ = m + V
-Correct:A
+DIFFICULTY:Hard
+Q:In which type of collision is kinetic energy conserved?
+A:Perfectly inelastic
+B:Inelastic
+C:Elastic
+D:Explosive
+ANS:C
 
-Category:Physics
-Difficulty:Hard
-Question:What is angular velocity measured in?
-A:m/s
-B:rad/s
-C:N
-D:J
-Correct:B
+DIFFICULTY:Hard
+Q:What is the phenomenon where light causes electrons to be emitted from a surface?
+A:Compton effect
+B:Photoelectric effect
+C:Zeeman effect
+D:Raman effect
+ANS:B
 
-Category:Physics
-Difficulty:Hard
-Question:What is the SI unit of capacitance?
-A:Ohm
-B:Farad
-C:Henry
-D:Tesla
-Correct:B
+DIFFICULTY:Hard
+Q:What is the dimension of gravitational constant G?
+A:M^-1 L^3 T^-2
+B:MLT^-2
+C:M^-2 L^2 T^-1
+D:ML^2 T^-3
+ANS:A
 
-Category:Physics
-Difficulty:Hard
-Question:What is Planck’s constant used for?
-A:Gravity
-B:Quantum energy calculations
-C:Motion
-D:Heat transfer
-Correct:B
+CATEGORY:Biology
+DIFFICULTY:Easy
+Q:What is the powerhouse of the cell?
+A:Nucleus
+B:Ribosome
+C:Mitochondria
+D:Golgi body
+ANS:C
 
-Category:Biology
-Difficulty:Easy
-Question:What is the basic unit of life?
-A:Atom
-B:Cell
-C:Tissue
-D:Organ
-Correct:B
+DIFFICULTY:Easy
+Q:How many chromosomes do human cells typically have?
+A:23
+B:44
+C:46
+D:48
+ANS:C
 
-Category:Biology
-Difficulty:Easy
-Question:Which organ pumps blood in the human body?
-A:Lungs
-B:Brain
-C:Heart
-D:Liver
-Correct:C
-
-Category:Biology
-Difficulty:Easy
-Question:What is the process by which plants make food?
+DIFFICULTY:Easy
+Q:What is the process by which plants make their food?
 A:Respiration
 B:Photosynthesis
 C:Digestion
 D:Transpiration
-Correct:B
+ANS:B
 
-Category:Biology
-Difficulty:Easy
-Question:Which gas do humans need to breathe?
-A:Carbon dioxide
-B:Oxygen
-C:Nitrogen
-D:Hydrogen
-Correct:B
+DIFFICULTY:Easy
+Q:What is the basic unit of life?
+A:Atom
+B:Tissue
+C:Organ
+D:Cell
+ANS:D
 
-Category:Biology
-Difficulty:Easy
-Question:What part of the plant conducts photosynthesis?
-A:Root
-B:Stem
-C:Leaf
-D:Flower
-Correct:C
-
-Category:Biology
-Difficulty:Easy
-Question:Which organ is responsible for thinking?
-A:Heart
-B:Liver
-C:Brain
-D:Kidney
-Correct:C
-
-Category:Biology
-Difficulty:Easy
-Question:What is the liquid part of blood called?
-A:Plasma
-B:Cells
-C:Platelets
-D:Tissue
-Correct:A
-
-Category:Biology
-Difficulty:Easy
-Question:Which vitamin is produced when skin is exposed to sunlight?
-A:Vitamin A
-B:Vitamin B
-C:Vitamin C
-D:Vitamin D
-Correct:D
-
-Category:Biology
-Difficulty:Easy
-Question:Which organ helps in breathing?
-A:Heart
-B:Lungs
-C:Stomach
-D:Kidney
-Correct:B
-
-Category:Biology
-Difficulty:Easy
-Question:What is the largest organ in the human body?
-A:Heart
-B:Liver
-C:Skin
-D:Brain
-Correct:C
-
-Category:Biology
-Difficulty:Medium
-Question:What is DNA?
-A:A protein
-B:A genetic material
-C:A cell organelle
-D:A hormone
-Correct:B
-
-Category:Biology
-Difficulty:Medium
-Question:Which organelle is known as the powerhouse of the cell?
-A:Nucleus
-B:Ribosome
-C:Mitochondria
-D:Chloroplast
-Correct:C
-
-Category:Biology
-Difficulty:Medium
-Question:What is the function of red blood cells?
-A:Fight infection
-B:Clot blood
-C:Carry oxygen
-D:Produce hormones
-Correct:C
-
-Category:Biology
-Difficulty:Medium
-Question:Which system controls body activities?
-A:Digestive system
-B:Nervous system
-C:Respiratory system
-D:Circulatory system
-Correct:B
-
-Category:Biology
-Difficulty:Medium
-Question:What is the process of cell division called?
-A:Respiration
-B:Mitosis
-C:Photosynthesis
-D:Digestion
-Correct:B
-
-Category:Biology
-Difficulty:Medium
-Question:Which blood cells help fight infection?
+DIFFICULTY:Easy
+Q:Which blood cells fight infection?
 A:Red blood cells
-B:White blood cells
-C:Platelets
-D:Plasma
-Correct:B
+B:Platelets
+C:White blood cells
+D:Plasma cells
+ANS:C
 
-Category:Biology
-Difficulty:Medium
-Question:What is the function of the kidney?
-A:Pump blood
-B:Filter waste from blood
-C:Produce oxygen
-D:Control movement
-Correct:B
+DIFFICULTY:Easy
+Q:What organ pumps blood through the body?
+A:Lungs
+B:Liver
+C:Kidney
+D:Heart
+ANS:D
 
-Category:Biology
-Difficulty:Medium
-Question:What is an ecosystem?
-A:A single organism
-B:A group of tissues
-C:Interaction of living and non-living things
-D:A type of cell
-Correct:C
+DIFFICULTY:Easy
+Q:What is DNA short for?
+A:Deoxyribonucleic Acid
+B:Dinitrogen Acetic Acid
+C:Double Nucleic Arrangement
+D:Deoxynitric Acid
+ANS:A
 
-Category:Biology
-Difficulty:Medium
-Question:Which part of the cell contains genetic material?
-A:Cytoplasm
-B:Nucleus
-C:Cell membrane
-D:Ribosome
-Correct:B
-
-Category:Biology
-Difficulty:Medium
-Question:What is the function of chlorophyll?
-A:Absorb sunlight
-B:Transport water
-C:Store energy
-D:Produce oxygen
-Correct:A
-
-Category:Biology
-Difficulty:Hard
-Question:What is the structure of DNA called?
-A:Single helix
-B:Double helix
-C:Triple helix
-D:Circular helix
-Correct:B
-
-Category:Biology
-Difficulty:Hard
-Question:What is the function of enzymes?
-A:Slow reactions
-B:Speed up chemical reactions
-C:Store energy
-D:Carry oxygen
-Correct:B
-
-Category:Biology
-Difficulty:Hard
-Question:What is osmosis?
-A:Movement of solute
-B:Movement of water across a semi-permeable membrane
-C:Cell division
-D:Energy production
-Correct:B
-
-Category:Biology
-Difficulty:Hard
-Question:What is homeostasis?
-A:Growth of cells
-B:Maintaining internal balance
-C:Energy production
-D:Cell death
-Correct:B
-
-Category:Biology
-Difficulty:Hard
-Question:What is the function of ribosomes?
-A:Protein synthesis
-B:Energy production
-C:DNA storage
-D:Waste removal
-Correct:A
-
-Category:Biology
-Difficulty:Hard
-Question:What is natural selection?
-A:Random process
-B:Survival of the fittest
-C:Cell division
-D:Energy transfer
-Correct:B
-
-Category:Biology
-Difficulty:Hard
-Question:What is the role of ATP?
-A:Store genetic information
-B:Provide energy to cells
-C:Carry oxygen
-D:Control movement
-Correct:B
-
-Category:Biology
-Difficulty:Hard
-Question:What is diffusion?
-A:Movement of particles from high to low concentration
-B:Movement of water only
-C:Cell division
-D:Energy storage
-Correct:A
-
-Category:Biology
-Difficulty:Hard
-Question:What is the function of the cell membrane?
-A:Control entry and exit of substances
-B:Produce energy
-C:Store DNA
-D:Synthesize proteins
-Correct:A
-
-Category:Biology
-Difficulty:Hard
-Question:What is a gene?
-A:A type of protein
-B:A segment of DNA
-C:A cell
-D:A tissue
-Correct:B
-
-Category:Chemistry
-Difficulty:Easy
-Question:What is the chemical symbol for water?
-A:H2O
-B:O2
-C:CO2
-D:H2
-Correct:A
-
-Category:Chemistry
-Difficulty:Easy
-Question:What is the pH value of pure water?
-A:5
-B:7
-C:9
-D:14
-Correct:B
-
-Category:Chemistry
-Difficulty:Easy
-Question:Which gas do plants absorb during photosynthesis?
+DIFFICULTY:Easy
+Q:Which gas do plants absorb during photosynthesis?
 A:Oxygen
 B:Nitrogen
-C:Carbon dioxide
+C:Carbon Dioxide
 D:Hydrogen
-Correct:C
+ANS:C
 
-Category:Chemistry
-Difficulty:Easy
-Question:What is the atomic number of hydrogen?
+DIFFICULTY:Easy
+Q:What is the largest organ of the human body?
+A:Liver
+B:Brain
+C:Skin
+D:Lungs
+ANS:C
+
+DIFFICULTY:Easy
+Q:What type of organism is a mushroom?
+A:Plant
+B:Animal
+C:Bacteria
+D:Fungus
+ANS:D
+
+DIFFICULTY:Medium
+Q:What is the process of cell division that produces two identical daughter cells?
+A:Meiosis
+B:Mitosis
+C:Budding
+D:Fission
+ANS:B
+
+DIFFICULTY:Medium
+Q:Which organelle is responsible for protein synthesis?
+A:Mitochondria
+B:Lysosome
+C:Ribosome
+D:Vacuole
+ANS:C
+
+DIFFICULTY:Medium
+Q:What is osmosis?
+A:Movement of solute from high to low concentration
+B:Movement of water through a semi-permeable membrane from low to high solute concentration
+C:Active transport of ions
+D:Diffusion of gases in lungs
+ANS:B
+
+DIFFICULTY:Medium
+Q:Which vitamin is produced by the skin upon exposure to sunlight?
+A:Vitamin A
+B:Vitamin B12
+C:Vitamin C
+D:Vitamin D
+ANS:D
+
+DIFFICULTY:Medium
+Q:What is the role of hemoglobin?
+A:Digest proteins
+B:Carry oxygen in the blood
+C:Filter blood in kidneys
+D:Produce insulin
+ANS:B
+
+DIFFICULTY:Medium
+Q:Where does fertilization typically occur in humans?
+A:Uterus
+B:Ovary
+C:Fallopian tube
+D:Cervix
+ANS:C
+
+DIFFICULTY:Medium
+Q:What is the term for organisms that make their own food?
+A:Heterotrophs
+B:Decomposers
+C:Autotrophs
+D:Parasites
+ANS:C
+
+DIFFICULTY:Medium
+Q:Which part of the brain controls balance and coordination?
+A:Cerebrum
+B:Cerebellum
+C:Medulla
+D:Hypothalamus
+ANS:B
+
+DIFFICULTY:Medium
+Q:What is the function of the kidneys?
+A:Produce bile
+B:Filter blood and produce urine
+C:Regulate heartbeat
+D:Absorb nutrients
+ANS:B
+
+DIFFICULTY:Medium
+Q:Which type of reproduction does not require two parents?
+A:Sexual reproduction
+B:Fertilization
+C:Asexual reproduction
+D:Meiosis
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is the central dogma of molecular biology?
+A:DNA to Protein to RNA
+B:RNA to DNA to Protein
+C:DNA to RNA to Protein
+D:Protein to RNA to DNA
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is a codon?
+A:A sequence of three nucleotides coding for an amino acid
+B:A single DNA strand
+C:A type of RNA polymerase
+D:A protein folding unit
+ANS:A
+
+DIFFICULTY:Hard
+Q:Which process converts glucose to pyruvate?
+A:Krebs cycle
+B:Oxidative phosphorylation
+C:Glycolysis
+D:Beta oxidation
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is the function of the enzyme helicase?
+A:Joins Okazaki fragments
+B:Unwinds the DNA double helix during replication
+C:Adds nucleotides to the new strand
+D:Proofreads newly synthesized DNA
+ANS:B
+
+DIFFICULTY:Hard
+Q:What is Hardy-Weinberg equilibrium used to describe?
+A:Rate of mutation in a population
+B:Allele and genotype frequencies in a non-evolving population
+C:Speed of natural selection
+D:Number of species in an ecosystem
+ANS:B
+
+DIFFICULTY:Hard
+Q:Which molecules carry amino acids to the ribosome during translation?
+A:mRNA
+B:rRNA
+C:tRNA
+D:snRNA
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is an operon?
+A:A single gene with multiple alleles
+B:A cluster of genes under a single promoter in prokaryotes
+C:A type of eukaryotic chromosome
+D:A ribosome subunit
+ANS:B
+
+DIFFICULTY:Hard
+Q:What is the term for a change in the DNA sequence?
+A:Transcription
+B:Mutation
+C:Translation
+D:Recombination
+ANS:B
+
+DIFFICULTY:Hard
+Q:Which organelle is responsible for the breakdown of fatty acids via beta-oxidation?
+A:Mitochondria
+B:Lysosome
+C:Peroxisome
+D:Endoplasmic Reticulum
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is apoptosis?
+A:Cell division
+B:Programmed cell death
+C:Uncontrolled cell growth
+D:Cell membrane repair
+ANS:B
+
+CATEGORY:Chemistry
+DIFFICULTY:Easy
+Q:What is the chemical symbol for water?
+A:WA
+B:HO
+C:H2O
+D:W2O
+ANS:C
+
+DIFFICULTY:Easy
+Q:How many elements are in the periodic table?
+A:108
+B:112
+C:118
+D:124
+ANS:C
+
+DIFFICULTY:Easy
+Q:What is the atomic number of Carbon?
+A:4
+B:6
+C:8
+D:12
+ANS:B
+
+DIFFICULTY:Easy
+Q:What type of bond forms between a metal and a non-metal?
+A:Covalent
+B:Metallic
+C:Ionic
+D:Hydrogen
+ANS:C
+
+DIFFICULTY:Easy
+Q:What is the pH of a neutral solution?
+A:0
+B:5
+C:7
+D:14
+ANS:C
+
+DIFFICULTY:Easy
+Q:What is the symbol for gold?
+A:Go
+B:Gd
+C:Ag
+D:Au
+ANS:D
+
+DIFFICULTY:Easy
+Q:Which gas is produced when an acid reacts with a metal?
+A:Oxygen
+B:Hydrogen
+C:Carbon dioxide
+D:Nitrogen
+ANS:B
+
+DIFFICULTY:Easy
+Q:What is the most abundant gas in Earth's atmosphere?
+A:Oxygen
+B:Argon
+C:Nitrogen
+D:Carbon dioxide
+ANS:C
+
+DIFFICULTY:Easy
+Q:What is the chemical formula for table salt?
+A:KCl
+B:NaCl
+C:CaCl2
+D:MgCl
+ANS:B
+
+DIFFICULTY:Easy
+Q:Which subatomic particle has a negative charge?
+A:Proton
+B:Neutron
+C:Nucleus
+D:Electron
+ANS:D
+
+DIFFICULTY:Medium
+Q:What is Avogadro's number?
+A:6.022 x 10^22
+B:6.022 x 10^23
+C:3.011 x 10^23
+D:9.109 x 10^23
+ANS:B
+
+DIFFICULTY:Medium
+Q:Which type of reaction releases energy?
+A:Endothermic
+B:Photolytic
+C:Exothermic
+D:Electrolytic
+ANS:C
+
+DIFFICULTY:Medium
+Q:What is the valency of oxygen?
 A:1
 B:2
 C:3
 D:4
-Correct:A
+ANS:B
 
-Category:Chemistry
-Difficulty:Easy
-Question:What is the chemical symbol for sodium?
-A:Na
-B:So
-C:Sd
-D:N
-Correct:A
+DIFFICULTY:Medium
+Q:What is the IUPAC name of CH4?
+A:Ethane
+B:Propane
+C:Methane
+D:Butane
+ANS:C
 
-Category:Chemistry
-Difficulty:Easy
-Question:Which state of matter has a definite shape and volume?
-A:Liquid
-B:Gas
-C:Solid
-D:Plasma
-Correct:C
+DIFFICULTY:Medium
+Q:In electrolysis, which electrode does reduction occur at?
+A:Anode
+B:Cathode
+C:Both electrodes
+D:Neither electrode
+ANS:B
 
-Category:Chemistry
-Difficulty:Easy
-Question:What is the center of an atom called?
-A:Electron
-B:Proton
-C:Nucleus
-D:Neutron
-Correct:C
+DIFFICULTY:Medium
+Q:What does Le Chatelier's principle state?
+A:Gases always occupy maximum volume
+B:A system in equilibrium will shift to oppose any imposed change
+C:Pressure and volume are always inversely proportional
+D:Entropy always increases
+ANS:B
 
-Category:Chemistry
-Difficulty:Easy
-Question:What is the chemical symbol for oxygen?
-A:O
-B:Ox
-C:Og
-D:O2
-Correct:A
+DIFFICULTY:Medium
+Q:Which isomers have the same molecular formula but differ in structural arrangement?
+A:Optical isomers
+B:Geometric isomers
+C:Structural isomers
+D:Conformational isomers
+ANS:C
 
-Category:Chemistry
-Difficulty:Easy
-Question:What is the most abundant gas in Earth's atmosphere?
+DIFFICULTY:Medium
+Q:What is the product when an acid reacts with a base?
+A:An oxide and water
+B:A salt and water
+C:A gas and a salt
+D:A metal and water
+ANS:B
+
+DIFFICULTY:Medium
+Q:What is the molar mass of CO2?
+A:28 g/mol
+B:32 g/mol
+C:44 g/mol
+D:48 g/mol
+ANS:C
+
+DIFFICULTY:Medium
+Q:Which element has the highest electronegativity?
 A:Oxygen
-B:Carbon dioxide
+B:Chlorine
 C:Nitrogen
-D:Hydrogen
-Correct:C
+D:Fluorine
+ANS:D
 
-Category:Chemistry
-Difficulty:Easy
-Question:What is the boiling point of water at standard pressure?
-A:50°C
-B:100°C
-C:150°C
-D:200°C
-Correct:B
+DIFFICULTY:Hard
+Q:What is the hybridization of carbon in benzene?
+A:sp
+B:sp2
+C:sp3
+D:sp3d
+ANS:B
 
-Category:Chemistry
-Difficulty:Medium
-Question:What is the atomic number?
-A:Number of neutrons
-B:Number of protons
-C:Number of electrons
-D:Mass number
-Correct:B
+DIFFICULTY:Hard
+Q:What does the Aufbau principle state?
+A:Electrons fill orbitals of highest energy first
+B:No two electrons can have the same four quantum numbers
+C:Electrons fill orbitals of lowest energy first
+D:Each orbital must be half-filled before pairing
+ANS:C
 
-Category:Chemistry
-Difficulty:Medium
-Question:What is the formula for carbon dioxide?
-A:CO
-B:CO2
-C:C2O
-D:O2C
-Correct:B
+DIFFICULTY:Hard
+Q:What is the rate law for a reaction first order in A and second order in B?
+A:Rate = k times A times B
+B:Rate = k times A squared times B
+C:Rate = k times A times B squared
+D:Rate = k times A squared times B squared
+ANS:C
 
-Category:Chemistry
-Difficulty:Medium
-Question:What type of bond involves sharing electrons?
-A:Ionic bond
-B:Covalent bond
-C:Metallic bond
-D:Hydrogen bond
-Correct:B
+DIFFICULTY:Hard
+Q:Which quantum number describes the orientation of an orbital?
+A:Principal quantum number n
+B:Azimuthal quantum number l
+C:Magnetic quantum number ml
+D:Spin quantum number ms
+ANS:C
 
-Category:Chemistry
-Difficulty:Medium
-Question:What is the pH of a strong acid?
-A:7
-B:>7
-C:<7
+DIFFICULTY:Hard
+Q:What is the Henderson-Hasselbalch equation used for?
+A:Calculating reaction rate constants
+B:Finding the pH of a buffer solution
+C:Determining bond energy
+D:Calculating molar volume
+ANS:B
+
+DIFFICULTY:Hard
+Q:Which law states total pressure of gas mixture equals sum of partial pressures?
+A:Boyle's Law
+B:Henry's Law
+C:Raoult's Law
+D:Dalton's Law of Partial Pressures
+ANS:D
+
+DIFFICULTY:Hard
+Q:What is a nucleophile?
+A:A species that donates an electron pair
+B:A species that accepts an electron pair
+C:A positively charged ion
+D:A free radical species
+ANS:A
+
+DIFFICULTY:Hard
+Q:What colligative property describes boiling point elevation?
+A:Osmotic pressure
+B:Vapor pressure lowering
+C:Ebullioscopy
+D:Cryoscopy
+ANS:C
+
+DIFFICULTY:Hard
+Q:In an SN2 reaction, what happens to the configuration of the carbon center?
+A:Configuration is retained
+B:Configuration is lost completely
+C:Inversion of configuration occurs
+D:Racemization occurs
+ANS:C
+
+DIFFICULTY:Hard
+Q:What does Hess's Law state?
+A:Heat of reaction depends on the path taken
+B:Enthalpy change is the same regardless of path, only initial and final states matter
+C:Entropy always increases in reactions
+D:Bond energies are always constant
+ANS:B
+
+CATEGORY:Maths
+DIFFICULTY:Easy
+Q:What is 15% of 200?
+A:20
+B:25
+C:30
+D:35
+ANS:C
+
+DIFFICULTY:Easy
+Q:What is the value of pi approximately?
+A:2.14
+B:3.14
+C:4.13
+D:3.41
+ANS:B
+
+DIFFICULTY:Easy
+Q:What is the square root of 144?
+A:11
+B:12
+C:13
 D:14
-Correct:C
+ANS:B
 
-Category:Chemistry
-Difficulty:Medium
-Question:What is Avogadro's number?
-A:6.022 × 10^23
-B:3 × 10^8
-C:9.8
-D:1.6 × 10^-19
-Correct:A
+DIFFICULTY:Easy
+Q:What is 7 multiplied by 8?
+A:54
+B:56
+C:58
+D:64
+ANS:B
 
-Category:Chemistry
-Difficulty:Medium
-Question:What is the molar mass of water?
-A:16 g/mol
-B:18 g/mol
-C:20 g/mol
-D:22 g/mol
-Correct:B
+DIFFICULTY:Easy
+Q:What is the perimeter of a square with side 5 cm?
+A:10 cm
+B:15 cm
+C:20 cm
+D:25 cm
+ANS:C
 
-Category:Chemistry
-Difficulty:Medium
-Question:What is oxidation?
-A:Gain of electrons
-B:Loss of electrons
-C:Gain of protons
-D:Loss of neutrons
-Correct:B
+DIFFICULTY:Easy
+Q:How many degrees are in a right angle?
+A:45
+B:60
+C:90
+D:180
+ANS:C
 
-Category:Chemistry
-Difficulty:Medium
-Question:What is reduction?
-A:Loss of electrons
-B:Gain of electrons
-C:Loss of energy
-D:Gain of protons
-Correct:B
+DIFFICULTY:Easy
+Q:What is the sum of angles in a triangle?
+A:90 degrees
+B:180 degrees
+C:270 degrees
+D:360 degrees
+ANS:B
 
-Category:Chemistry
-Difficulty:Medium
-Question:What type of reaction is combustion?
-A:Endothermic
-B:Exothermic
-C:Neutral
-D:Reversible
-Correct:B
-
-Category:Chemistry
-Difficulty:Medium
-Question:What is the periodic table?
-A:List of compounds
-B:Arrangement of elements
-C:List of reactions
-D:Energy chart
-Correct:B
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is the ideal gas equation?
-A:PV = nRT
-B:P = VRT
-C:PV = RT
-D:PVT = nR
-Correct:A
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is the unit of molarity?
-A:mol
-B:mol/L
-C:g/mol
-D:L/mol
-Correct:B
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is the oxidation state of oxygen in most compounds?
-A:-1
-B:-2
-C:+1
-D:+2
-Correct:B
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is the enthalpy change of an exothermic reaction?
-A:Positive
-B:Negative
-C:Zero
-D:Infinite
-Correct:B
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is Le Chatelier’s principle?
-A:Reaction speed law
-B:Equilibrium shift due to changes
-C:Energy conservation
-D:Bond formation
-Correct:B
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is the pH of a strong base?
-A:<7
-B:=7
-C:>7
-D:0
-Correct:C
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is a catalyst?
-A:Slows reaction
-B:Increases reaction rate without being consumed
-C:Stops reaction
-D:Changes product
-Correct:B
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is hybridization in chemistry?
-A:Mixing atomic orbitals
-B:Mixing compounds
-C:Breaking bonds
-D:Energy transfer
-Correct:A
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is the unit of entropy?
-A:J/mol·K
-B:J
-C:K
-D:mol
-Correct:A
-
-Category:Chemistry
-Difficulty:Hard
-Question:What is an isomer?
-A:Same formula, different structure
-B:Different formula, same structure
-C:Same atoms
-D:Same mass only
-Correct:A
-
-Category:Maths
-Difficulty:Easy
-Question:What is 5 + 3?
-A:6
-B:7
+DIFFICULTY:Easy
+Q:What is 2 to the power of 3?
+A:4
+B:6
 C:8
 D:9
-Correct:C
+ANS:C
 
-Category:Maths
-Difficulty:Easy
-Question:What is 10 - 4?
-A:5
-B:6
-C:7
-D:8
-Correct:B
-
-Category:Maths
-Difficulty:Easy
-Question:What is 6 × 2?
+DIFFICULTY:Easy
+Q:What is the area of a rectangle with length 6 and width 4?
 A:10
-B:12
-C:14
-D:16
-Correct:B
-
-Category:Maths
-Difficulty:Easy
-Question:What is 15 ÷ 3?
-A:3
-B:4
-C:5
-D:6
-Correct:C
-
-Category:Maths
-Difficulty:Easy
-Question:What is the square of 4?
-A:8
-B:12
-C:16
-D:20
-Correct:C
-
-Category:Maths
-Difficulty:Easy
-Question:What is 9 + 6?
-A:14
-B:15
-C:16
-D:17
-Correct:B
-
-Category:Maths
-Difficulty:Easy
-Question:What is 7 × 3?
-A:20
-B:21
+B:20
 C:24
-D:27
-Correct:B
+D:28
+ANS:C
 
-Category:Maths
-Difficulty:Easy
-Question:What is 20 ÷ 5?
-A:2
-B:3
-C:4
-D:5
-Correct:C
-
-Category:Maths
-Difficulty:Easy
-Question:What is the value of 2^3?
-A:6
-B:8
-C:9
-D:10
-Correct:B
-
-Category:Maths
-Difficulty:Easy
-Question:What is 12 + 8?
-A:18
-B:19
-C:20
-D:21
-Correct:C
-
-Category:Maths
-Difficulty:Medium
-Question:What is the value of x in 2x + 4 = 10?
-A:2
-B:3
-C:4
-D:5
-Correct:B
-
-Category:Maths
-Difficulty:Medium
-Question:What is the area of a rectangle with length 5 and width 3?
-A:8
-B:10
-C:15
-D:20
-Correct:C
-
-Category:Maths
-Difficulty:Medium
-Question:What is the square root of 81?
-A:7
-B:8
-C:9
-D:10
-Correct:C
-
-Category:Maths
-Difficulty:Medium
-Question:What is the value of 3^4?
-A:27
-B:64
-C:81
-D:12
-Correct:C
-
-Category:Maths
-Difficulty:Medium
-Question:What is the perimeter of a square with side 6?
-A:12
-B:18
-C:24
-D:30
-Correct:C
-
-Category:Maths
-Difficulty:Medium
-Question:What is 25% of 200?
-A:25
-B:40
-C:50
-D:75
-Correct:C
-
-Category:Maths
-Difficulty:Medium
-Question:What is the value of x in x/2 = 6?
+DIFFICULTY:Easy
+Q:What is the least common multiple of 4 and 6?
 A:8
 B:10
 C:12
-D:14
-Correct:C
+D:24
+ANS:C
 
-Category:Maths
-Difficulty:Medium
-Question:What is the mean of 2, 4, 6, 8?
+DIFFICULTY:Medium
+Q:If 3x + 7 = 22, what is x?
 A:4
 B:5
 C:6
 D:7
-Correct:B
+ANS:B
 
-Category:Maths
-Difficulty:Medium
-Question:What is 7^2?
-A:42
-B:49
-C:56
-D:63
-Correct:B
+DIFFICULTY:Medium
+Q:What is the slope of the line y = 3x + 2?
+A:2
+B:3
+C:5
+D:1/3
+ANS:B
 
-Category:Maths
-Difficulty:Medium
-Question:What is the area of a triangle with base 10 and height 5?
-A:25
-B:30
-C:35
-D:50
-Correct:A
-
-Category:Maths
-Difficulty:Hard
-Question:What is the solution to x^2 - 4 = 0?
-A:x = ±2
-B:x = 4
-C:x = -4
-D:x = 0
-Correct:A
-
-Category:Maths
-Difficulty:Hard
-Question:What is the value of sin(90°)?
+DIFFICULTY:Medium
+Q:What is the value of sin(90 degrees)?
 A:0
-B:1
-C:-1
-D:0.5
-Correct:B
+B:0.5
+C:root 2 over 2
+D:1
+ANS:D
 
-Category:Maths
-Difficulty:Hard
-Question:What is the derivative of x^2?
-A:x
-B:2x
-C:x^2
-D:2
-Correct:B
+DIFFICULTY:Medium
+Q:How many prime numbers are there between 1 and 20?
+A:6
+B:7
+C:8
+D:9
+ANS:C
 
-Category:Maths
-Difficulty:Hard
-Question:What is the value of log10(100)?
+DIFFICULTY:Medium
+Q:In the quadratic formula for ax^2 + bx + c = 0, what is x?
+A:(-b plus or minus root of b^2 - 4ac) / a
+B:(-b plus or minus root of b^2 - 4ac) / 2a
+C:(b plus or minus root of b^2 + 4ac) / 2a
+D:(-b plus or minus root of b^2 + 4ac) / 2a
+ANS:B
+
+DIFFICULTY:Medium
+Q:What is log base 10 of 1000?
+A:2
+B:3
+C:4
+D:10
+ANS:B
+
+DIFFICULTY:Medium
+Q:What is the sum of the first 10 natural numbers?
+A:45
+B:50
+C:55
+D:60
+ANS:C
+
+DIFFICULTY:Medium
+Q:What is the determinant of the 2x2 matrix with rows [2,3] and [1,4]?
+A:3
+B:5
+C:8
+D:11
+ANS:B
+
+DIFFICULTY:Medium
+Q:How many ways can 4 people be arranged in a line?
+A:16
+B:24
+C:12
+D:8
+ANS:B
+
+DIFFICULTY:Medium
+Q:What is the probability of getting heads when a fair coin is tossed?
+A:1/4
+B:1/3
+C:1/2
+D:2/3
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is the derivative of x cubed?
+A:x squared
+B:2x squared
+C:3x squared
+D:3x cubed
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is the integral of 2x with respect to x?
+A:2x squared + C
+B:x squared + C
+C:x + C
+D:2 + C
+ANS:B
+
+DIFFICULTY:Hard
+Q:In a geometric series with first term 3 and common ratio 2, what is the 5th term?
+A:24
+B:36
+C:48
+D:96
+ANS:C
+
+DIFFICULTY:Hard
+Q:What is the value of i squared in complex numbers?
 A:1
-B:2
-C:10
-D:100
-Correct:B
+B:0
+C:-1
+D:i
+ANS:C
 
-Category:Maths
-Difficulty:Hard
-Question:What is the sum of angles in a triangle?
-A:90°
-B:180°
-C:270°
-D:360°
-Correct:B
+DIFFICULTY:Hard
+Q:If P(A)=0.4 and P(B)=0.3 and A and B are independent, what is P(A and B)?
+A:0.07
+B:0.12
+C:0.70
+D:0.10
+ANS:B
 
-Category:Maths
-Difficulty:Hard
-Question:What is the formula for the area of a circle?
-A:πr
-B:2πr
-C:πr^2
-D:r^2
-Correct:C
+DIFFICULTY:Hard
+Q:What is the sum of an infinite geometric series with first term 1 and common ratio 1/2?
+A:1
+B:1.5
+C:2
+D:3
+ANS:C
 
-Category:Maths
-Difficulty:Hard
-Question:What is the value of 1/x when x = 0?
+DIFFICULTY:Hard
+Q:What does the Fundamental Theorem of Calculus connect?
+A:Derivatives and limits
+B:Differentiation and integration
+C:Trigonometry and algebra
+D:Series and sequences
+ANS:B
+
+DIFFICULTY:Hard
+Q:What is the value of 0 factorial?
 A:0
 B:1
 C:Undefined
 D:Infinity
-Correct:C
+ANS:B
 
-Category:Maths
-Difficulty:Hard
-Question:What is the solution of 2x - 6 = 0?
-A:2
-B:3
-C:4
-D:6
-Correct:B
+DIFFICULTY:Hard
+Q:Which of the following is Euler's identity?
+A:e to the power i*pi = 1
+B:e to the power i*pi + 1 = 0
+C:e to the power pi = i
+D:i to the power pi + e = 0
+ANS:B
 
-Category:Maths
-Difficulty:Hard
-Question:What is the slope of the line y = 3x + 2?
-A:2
-B:3
-C:5
-D:1
-Correct:B
-
-Category:Maths
-Difficulty:Hard
-Question:What is the value of cos(0°)?
+DIFFICULTY:Hard
+Q:What is the rank of a 3x3 identity matrix?
 A:0
 B:1
-C:-1
-D:0.5
-Correct:B
+C:2
+D:3
+ANS:D

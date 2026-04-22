@@ -1,314 +1,342 @@
+
 #include <iostream>
 #include <fstream>
 #include <sstream>
-#include <string>
 #include <vector>
 #include <map>
+#include <string>
 #include <algorithm>
 #include <cstdlib>
 #include <ctime>
 
-// ==================== Question Class Hierarchy ====================
+using namespace std;
 class Question {
-protected:
-    std::string questionText;
-public:
-    Question(const std::string &text) : questionText(text) {}
-    virtual void displayQuestion() const = 0;
-    virtual bool checkAnswer(int answer) const = 0;
-    virtual int getOptionCount() const = 0;
-    virtual std::string getCategory() const { return ""; }
-    virtual std::string getDifficulty() const { return ""; }
-    virtual ~Question() = default;
-};
-
-class MCQQuestion : public Question {
 private:
-    std::string category;
-    std::string difficulty;
-    std::vector<std::string> options;
-    int correctAnswer; // 1-based index (1=A, 2=B, 3=C, 4=D)
-public:
-    MCQQuestion(const std::string &cat, const std::string &diff, const std::string &text,
-                const std::vector<std::string> &opts, int answer)
-        : Question(text), category(cat), difficulty(diff), options(opts), correctAnswer(answer) {}
-    
-    void displayQuestion() const override {
-        std::cout << questionText << std::endl;
-        for (size_t i = 0; i < options.size(); i++) {
-            std::cout << i + 1 << ". " << options[i] << std::endl;
-        }
-    }
-    
-    bool checkAnswer(int answer) const override {
-        return answer == correctAnswer;
-    }
-    
-    int getOptionCount() const override {
-        return options.size();
-    }
-    
-    std::string getCategory() const override { return category; }
-    std::string getDifficulty() const override { return difficulty; }
-};
+    string questionText;
+    string options[4]; 
+    char   correctAnswer;
+    string category;
+    string difficulty;
 
-// ==================== HashTable Class ====================
-class HashTable {
-private:
-    std::map<std::string, std::vector<Question*>> table;
-    
-    std::string makeKey(const std::string &category, const std::string &difficulty) const {
-        return category + "|" + difficulty;
-    }
-    
 public:
-    void addQuestion(Question* q) {
-        std::string key = makeKey(q->getCategory(), q->getDifficulty());
-        table[key].push_back(q);
+    Question() : correctAnswer(' ') {
+        options[0]=options[1]=options[2]=options[3]="";
     }
-    
-    std::vector<Question*>& getQuestions(const std::string &category, const std::string &difficulty) {
-        std::string key = makeKey(category, difficulty);
-        return table[key];
+
+    Question(const string& q, const string opts[4],
+             char ans, const string& cat, const string& diff)
+        : questionText(q), correctAnswer(ans), category(cat), difficulty(diff)
+    {
+        for (int i = 0; i < 4; i++)
+            options[i] = opts[i];
     }
-    
-    // Get all questions regardless of category/difficulty
-    std::vector<Question*> getAllQuestions() {
-        std::vector<Question*> allQuestions;
-        for (auto &pair : table) {
-            for (auto q : pair.second) {
-                allQuestions.push_back(q);
-            }
+
+
+    string getQuestion()   const { return questionText;   }
+    string getOption(int i) const { return options[i];     }
+    char   getAnswer()     const { return correctAnswer;   }
+    string getCategory()   const { return category;        }
+    string getDifficulty() const { return difficulty;      }
+
+    void display(int number) const {
+        cout << "\nQ" << number << ". " << questionText << "\n";
+        char label = 'A';
+        for (int i = 0; i < 4; i++) {
+            cout << "   " << label++ << ") " << options[i] << "\n";
         }
-        return allQuestions;
     }
-    
-    // Get questions by category only (all difficulties)
-    std::vector<Question*> getQuestionsByCategory(const std::string &category) {
-        std::vector<Question*> result;
-        for (auto &pair : table) {
-            if (pair.first.find(category) == 0) {
-                for (auto q : pair.second) {
-                    result.push_back(q);
-                }
-            }
-        }
-        return result;
-    }
-    
-    // Get questions by difficulty only (all categories)
-    std::vector<Question*> getQuestionsByDifficulty(const std::string &difficulty) {
-        std::vector<Question*> result;
-        for (auto &pair : table) {
-            if (pair.first.find(difficulty) != std::string::npos) {
-                for (auto q : pair.second) {
-                    result.push_back(q);
-                }
-            }
-        }
-        return result;
-    }
-    
-    ~HashTable() {
-        for (auto &pair : table) {
-            for (auto q : pair.second) {
-                delete q;
-            }
-        }
+
+    bool checkAnswer(char userAns) const {
+        return (toupper(userAns) == toupper(correctAnswer));
     }
 };
-
-// ==================== Quiz Class ====================
-class Quiz {
+class QuestionManager {
 private:
-    HashTable hashTable;
-    int score;
-    
+    map<string, map<string, vector<Question>>> questionBank;
+    static string trim(const string& s) {
+        size_t start = s.find_first_not_of(" \t\r\n");
+        if (start == string::npos) return "";
+        size_t end = s.find_last_not_of(" \t\r\n");
+        return s.substr(start, end - start + 1);
+    }
+
 public:
-    Quiz() : score(0) {}
-    
-    bool loadQuestionsFromFile(const std::string &filename) {
-        std::ifstream file(filename);
+
+    bool loadFromFile(const string& filename) {
+        ifstream file(filename.c_str());
         if (!file.is_open()) {
+            cerr << "[ERROR] Cannot open \"" << filename << "\"\n";
+            cerr << "        Make sure questions.txt is in the same folder.\n";
             return false;
         }
-        
-        std::string line;
-        std::string category, difficulty, questionText;
-        std::vector<std::string> options(4);
-        int correctAnswer;
-        
-        while (std::getline(file, line)) {
-            // Trim whitespace
-            line.erase(0, line.find_first_not_of(" \t\r\n"));
-            line.erase(line.find_last_not_of(" \t\r\n") + 1);
-            
+
+        string currentCategory = "";
+        string currentDifficulty = "";
+        string line;
+
+
+        string  qText  = "";
+        string  opts[4] = {"","","",""};
+        char    ans    = ' ';
+        int     optIdx = 0;   
+
+        auto saveQuestion = [&]() {
+            if (!qText.empty() && ans != ' ' &&
+                !currentCategory.empty() && !currentDifficulty.empty()) {
+                Question q(qText, opts, ans, currentCategory, currentDifficulty);
+                questionBank[currentCategory][currentDifficulty].push_back(q);
+                // reset
+                qText = "";
+                opts[0]=opts[1]=opts[2]=opts[3]="";
+                ans = ' ';
+                optIdx = 0;
+            }
+        };
+
+        while (getline(file, line)) {
+            line = trim(line);
             if (line.empty()) continue;
-            
-            if (line.find("Category:") == 0) {
-                category = line.substr(9);
+
+            if (line.substr(0,9) == "CATEGORY:") {
+                saveQuestion();
+                currentCategory = trim(line.substr(9));
+                currentDifficulty = "";
             }
-            else if (line.find("Difficulty:") == 0) {
-                difficulty = line.substr(11);
+            else if (line.substr(0,11) == "DIFFICULTY:") {
+                saveQuestion();
+                currentDifficulty = trim(line.substr(11));
+                optIdx = 0;
             }
-            else if (line.find("Question:") == 0) {
-                questionText = line.substr(9);
+            else if (line.substr(0,2) == "Q:") {
+                saveQuestion();
+                qText  = trim(line.substr(2));
+                optIdx = 0;
             }
-            else if (line.find("A:") == 0) {
-                options[0] = line.substr(2);
+            else if (line.size() >= 2 && line[1] == ':' &&
+                     (line[0]=='A'||line[0]=='B'||line[0]=='C'||line[0]=='D')) {
+                int idx = line[0] - 'A';
+                opts[idx] = trim(line.substr(2));
             }
-            else if (line.find("B:") == 0) {
-                options[1] = line.substr(2);
-            }
-            else if (line.find("C:") == 0) {
-                options[2] = line.substr(2);
-            }
-            else if (line.find("D:") == 0) {
-                options[3] = line.substr(2);
-            }
-            else if (line.find("Correct:") == 0) {
-                char c = line[8];
-                if (c >= 'A' && c <= 'D') {
-                    correctAnswer = c - 'A' + 1;
-                } else {
-                    continue;
-                }
-                
-                // Create and add the question
-                hashTable.addQuestion(new MCQQuestion(category, difficulty, questionText, options, correctAnswer));
+            else if (line.substr(0,4) == "ANS:") {
+                ans = toupper(trim(line.substr(4))[0]);
             }
         }
-        
+        saveQuestion();
         file.close();
         return true;
     }
-    
-    void startQuiz(int numQuestions, const std::string &category, const std::string &difficulty) {
-        std::vector<Question*> questions;
-        
-        // Select questions based on filters
-        if (category == "All" && difficulty == "All") {
-            questions = hashTable.getAllQuestions();
+
+    vector<Question> getQuestions(const string& category,
+                                  const string& difficulty,
+                                  int count) {
+        vector<Question> result;
+        if (questionBank.count(category) &&
+            questionBank[category].count(difficulty)) {
+            result = questionBank[category][difficulty];
+            for (int i = (int)result.size()-1; i > 0; i--) {
+                int j = rand() % (i + 1);
+                swap(result[i], result[j]);
+            }
+            if ((int)result.size() > count)
+                result.resize(count);
         }
-        else if (category == "All") {
-            questions = hashTable.getQuestionsByDifficulty(difficulty);
-        }
-        else if (difficulty == "All") {
-            questions = hashTable.getQuestionsByCategory(category);
-        }
-        else {
-            questions = hashTable.getQuestions(category, difficulty);
-        }
-        
+        return result;
+    }
+
+    vector<string> getCategories() const {
+        vector<string> cats;
+        for (auto it = questionBank.begin(); it != questionBank.end(); ++it)
+            cats.push_back(it->first);
+        return cats;
+    }
+
+    int totalLoaded() const {
+        int total = 0;
+        for (auto& cat : questionBank)
+            for (auto& diff : cat.second)
+                total += (int)diff.second.size();
+        return total;
+    }
+};
+class Quiz {
+private:
+    QuestionManager& manager;
+    int totalScore;
+    int totalQuestions;
+
+    // Separator line
+    void separator(char c = '-', int len = 55) const {
+        cout << string(len, c) << "\n";
+    }
+
+    // Colour helpers (ANSI – most terminals support these)
+    void printGreen(const string& s) const { cout << "\033[32m" << s << "\033[0m"; }
+    void printRed  (const string& s) const { cout << "\033[31m" << s << "\033[0m"; }
+    void printCyan (const string& s) const { cout << "\033[36m" << s << "\033[0m"; }
+    void printYellow(const string& s) const { cout << "\033[33m" << s << "\033[0m"; }
+
+    int runSection(const vector<Question>& questions,
+                   const string& diffLabel) {
         if (questions.empty()) {
-            std::cout << "\nNo questions found for the selected category and difficulty.\n";
-            std::cout << "Please try different options.\n";
-            return;
+            cout << "  [No questions loaded for " << diffLabel << "]\n";
+            return 0;
         }
-        
-        // Shuffle questions
-        std::srand(std::time(0));
-        std::random_shuffle(questions.begin(), questions.end());
-        
-        // Limit to requested number
-        int total = std::min(numQuestions, (int)questions.size());
-        
-        score = 0;
-        int answer;
-        
-        std::cout << "\n" << std::string(50, '=') << std::endl;
-        std::cout << "QUIZ STARTED - " << total << " Questions" << std::endl;
-        std::cout << std::string(50, '=') << std::endl;
-        
-        for (int i = 0; i < total; i++) {
-            std::cout << "\nQuestion " << i + 1 << " of " << total << ":" << std::endl;
-            std::cout << "Category: " << questions[i]->getCategory() 
-                      << " | Difficulty: " << questions[i]->getDifficulty() << std::endl;
-            std::cout << std::string(50, '-') << std::endl;
-            questions[i]->displayQuestion();
-            
-            std::cout << "\nYour answer (1-" << questions[i]->getOptionCount() << "): ";
-            std::cin >> answer;
-            
-            // Validate input
-            while (std::cin.fail() || answer < 1 || answer > questions[i]->getOptionCount()) {
-                std::cin.clear();
-                std::cin.ignore(10000, '\n');
-                std::cout << "Invalid choice. Please enter a number between 1 and " 
-                         << questions[i]->getOptionCount() << ": ";
-                std::cin >> answer;
+
+        separator('=');
+        printCyan("  >> " + diffLabel + " Questions <<\n");
+        separator('=');
+
+        int sectionScore = 0;
+        for (int i = 0; i < (int)questions.size(); i++) {
+            questions[i].display(i + 1);
+
+            char userAns = ' ';
+            bool validInput = false;
+            while (!validInput) {
+                cout << "  Your answer (A/B/C/D): ";
+                string input;
+                cin >> input;
+                if (!input.empty()) {
+                    userAns = toupper(input[0]);
+                    if (userAns=='A'||userAns=='B'||userAns=='C'||userAns=='D')
+                        validInput = true;
+                }
+                if (!validInput)
+                    cout << "  [Invalid] Please enter A, B, C, or D.\n";
             }
-            
-            if (questions[i]->checkAnswer(answer)) {
-                std::cout << "✓ Correct!\n";
-                score++;
+
+            if (questions[i].checkAnswer(userAns)) {
+                printGreen("  ✔  Correct!\n");
+                sectionScore++;
             } else {
-                std::cout << "✗ Wrong.\n";
+                printRed("  ✘  Wrong! ");
+                cout << "Correct answer: " << questions[i].getAnswer() << "\n";
             }
         }
-        
-        // Display final results
-        std::cout << "\n" << std::string(50, '=') << std::endl;
-        std::cout << "QUIZ COMPLETED!" << std::endl;
-        std::cout << std::string(50, '=') << std::endl;
-        std::cout << "Your Score: " << score << "/" << total << std::endl;
-        
-        double percentage = (double)score / total * 100;
-        std::cout << "Percentage: " << percentage << "%" << std::endl;
-        
-        if (percentage >= 90) {
-            std::cout << "Grade: Excellent! 🌟" << std::endl;
-        } else if (percentage >= 70) {
-            std::cout << "Grade: Good! 👍" << std::endl;
-        } else if (percentage >= 50) {
-            std::cout << "Grade: Average. Keep practicing! 📚" << std::endl;
-        } else {
-            std::cout << "Grade: Need improvement. Study harder! 💪" << std::endl;
+
+        cout << "\n  Section score: " << sectionScore
+             << " / " << questions.size() << "\n";
+        return sectionScore;
+    }
+
+
+    void displayScoreBar(int score, int total) const {
+        int filled = (total > 0) ? (score * 20 / total) : 0;
+        cout << "  [";
+        for (int i = 0; i < 20; i++)
+            cout << (i < filled ? '#' : '-');
+        cout << "] " << score << "/" << total << "\n";
+    }
+
+public:
+    Quiz(QuestionManager& mgr) : manager(mgr), totalScore(0), totalQuestions(0) {}
+
+    void showBanner() const {
+        cout << "\n";
+        separator('*');
+        cout << "*          WELCOME TO THE QUIZ GAME                  *\n";
+        cout << "*     Categories: Tech | Physics | Biology            *\n";
+        cout << "*                 Chemistry | Maths                   *\n";
+        separator('*');
+        cout << "\n";
+    }
+
+
+    string chooseCategory() const {
+        vector<string> cats = manager.getCategories();
+        cout << "\n  Choose a category:\n";
+        for (int i = 0; i < (int)cats.size(); i++)
+            cout << "  " << (i+1) << ". " << cats[i] << "\n";
+        cout << "  0. All categories\n";
+
+        int choice = -1;
+        while (choice < 0 || choice > (int)cats.size()) {
+            cout << "  Enter number: ";
+            cin >> choice;
+            if (cin.fail()) { cin.clear(); cin.ignore(1000,'\n'); choice = -1; }
         }
-        std::cout << std::string(50, '=') << std::endl;
+        if (choice == 0) return "ALL";
+        return cats[choice - 1];
+    }
+
+    void playCategory(const string& cat) {
+        vector<string> diffs = {"Easy", "Medium", "Hard"};
+        int catScore = 0;
+        int catTotal = 0;
+
+        separator('=', 55);
+        printYellow("  CATEGORY: " + cat + "\n");
+        separator('=', 55);
+
+        for (const string& diff : diffs) {
+            vector<Question> qs = manager.getQuestions(cat, diff, 10);
+            catTotal += (int)qs.size();
+            catScore += runSection(qs, diff);
+        }
+
+        separator();
+        cout << "  Category Total: " << catScore << " / " << catTotal << "\n";
+        displayScoreBar(catScore, catTotal);
+
+        totalScore     += catScore;
+        totalQuestions += catTotal;
+    }
+
+    void start() {
+        showBanner();
+
+        bool playing = true;
+        while (playing) {
+            totalScore     = 0;
+            totalQuestions = 0;
+
+            string chosen = chooseCategory();
+
+            if (chosen == "ALL") {
+                vector<string> cats = manager.getCategories();
+                for (const string& c : cats)
+                    playCategory(c);
+            } else {
+                playCategory(chosen);
+            }
+
+            separator('*');
+            cout << "\n  *** GAME OVER ***\n\n";
+            cout << "  Final Score: " << totalScore
+                 << " / " << totalQuestions << "\n";
+            displayScoreBar(totalScore, totalQuestions);
+
+            double pct = (totalQuestions > 0)
+                         ? (100.0 * totalScore / totalQuestions) : 0.0;
+            cout << "  Percentage:  " << (int)pct << "%\n\n";
+
+            if      (pct >= 80) printGreen("  Excellent! Outstanding performance!\n");
+            else if (pct >= 60) printYellow("  Good job! Keep practising!\n");
+            else                printRed("  Keep studying – you can do better!\n");
+
+            separator('*');
+
+            // Play again?
+            cout << "\n  Play again? (Y/N): ";
+            char again; cin >> again;
+            playing = (toupper(again) == 'Y');
+        }
+
+        cout << "\n  Thanks for playing! Goodbye!\n\n";
     }
 };
 
-// ==================== Main Function ====================
 int main() {
-    Quiz quiz;
-    
-    std::cout << std::string(50, '=') << std::endl;
-    std::cout << "       WELCOME TO THE QUIZ APPLICATION" << std::endl;
-    std::cout << std::string(50, '=') << std::endl;
-    
-    // Load questions from file
-    if (!quiz.loadQuestionsFromFile("questions.txt")) {
-        std::cerr << "\nError: Failed to load 'questions.txt'" << std::endl;
-        std::cerr << "Please make sure the file exists in the same directory." << std::endl;
+    srand((unsigned int)time(0));
+
+    QuestionManager manager;
+    if (!manager.loadFromFile("questions.txt"))
         return 1;
-    }
-    
-    std::cout << "\nQuestions loaded successfully!" << std::endl;
-    
-    std::string category, difficulty;
-    int numQuestions;
-    
-    std::cout << "\nAvailable Categories: Tech, Chemistry, Physics, Biology, Maths, All" << std::endl;
-    std::cout << "Enter category: ";
-    std::getline(std::cin, category);
-    
-    std::cout << "\nAvailable Difficulties: Easy, Medium, Hard, All" << std::endl;
-    std::cout << "Enter difficulty: ";
-    std::getline(std::cin, difficulty);
-    
-    std::cout << "\nHow many questions do you want? ";
-    std::cin >> numQuestions;
-    
-    // Validate number of questions
-    while (std::cin.fail() || numQuestions <= 0) {
-        std::cin.clear();
-        std::cin.ignore(10000, '\n');
-        std::cout << "Invalid number. Please enter a positive integer: ";
-        std::cin >> numQuestions;
-    }
-    
-    quiz.startQuiz(numQuestions, category, difficulty);
-    
+
+    cout << "  [" << manager.totalLoaded() << " questions loaded]\n";
+
+    Quiz game(manager);
+    game.start();
+
     return 0;
 }
